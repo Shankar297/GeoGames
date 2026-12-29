@@ -1,0 +1,42 @@
+{
+  "en": {
+    "code": "en",
+    "name": "English",
+    "root": "/"
+  },
+  "es": {
+    "code": "es",
+    "name": "Español",
+    "root": "/es/"
+  },
+  "de": {
+    "code": "de",
+    "name": "Deutsch",
+    "root": "/de/"
+  },
+  "fr": {
+    "code": "fr",
+    "name": "Français",
+    "root": "/fr/"
+  },
+  "nl": {
+    "code": "nl",
+    "name": "Nederlands",
+    "root": "/nl/"
+  },
+  "ba": {
+    "code": "ba",
+    "name": "Bosanski",
+    "root": "/ba/"
+  },
+  "pl": {
+    "code": "pl",
+    "name": "Polski",
+    "root": "/pl/"
+  },
+  "ar": {
+    "code": "ar",
+    "name": "العربية",
+    "root": "/ar/"
+  }
+}

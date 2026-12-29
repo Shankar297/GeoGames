@@ -1,0 +1,122 @@
+<!Doctype HTML> 
+<html lang="en"> 
+	
+<head> 
+	
+	<title>Solar System Labeling Quiz - World Geography Games</title>
+	
+	<!-- meta -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	<meta name="Description" content="Free, interactive solar system quizzes for primary schools: name the planets, order the planets, learn the life cycle of the sun." />
+	<!-- js -->
+<link rel="shortcut icon" href="img.ico" type="image/x-icon" /> 
+
+    
+    <style>
+			html,
+			body {
+			  background-color: #000000;
+			  width: 100%;
+			  height: 100%;
+			  margin: 0;
+			  padding: 0;
+			  overflow: hidden;
+			}
+			
+			#geo-game {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+			
+			@font-face {
+  font-family: "regular";
+  src: 
+       url('/css/OpenSansRegular.woff2') format('woff2'),
+       url('/css/OpenSansRegular.woff') format('woff');
+}
+
+@font-face {
+  font-family: "semiBold";
+  src: 
+       url('/css/OpenSansSemiBold.woff2') format('woff2'),
+       url('/css/OpenSansSemiBold.woff') format('woff');
+}
+
+@font-face {
+    font-family: "bold";
+    src: url('/css/OpenSansBold.woff2') format('woff2'),
+         url('/css/OpenSansBold.woff') format('woff');
+}
+
+@font-face {
+  font-family: "extraBold";
+  src: url('/css/OpenSansExtraBold.woff2') format('woff2'),
+       url('/css/OpenSansExtraBold.woff') format('woff');
+}
+			
+            #font1 {
+				position:absolute; 
+				left:-1000px; visibility:hidden;
+                font-family: "bold"; 
+            }
+            #font2 {
+                font-family: "extraBold"; 
+				position:absolute; 
+				left:-1000px; visibility:hidden;
+            }
+            #font3 {
+                font-family: "semiBold"; 
+				position:absolute; 
+				left:-1000px; visibility:hidden;
+            }
+        </style>
+
+<script>
+if (top !== self) {
+	alert('You are being redirected to the original source of this content at '+ self.location.href);
+	top.location.href = self.location.href;
+	}
+</script>
+	<!-- Google tag (gtag.js) -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-RMM2F3NSTN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RMM2F3NSTN');
+</script> -->
+ 
+                
+
+</head>
+
+	
+<body>
+	<!-- © World Geography Games. You are not permitted to copy, broadcast, download, store (in any medium), transmit, show or play in public, adapt or change in any way the content of these web pages for any other purpose whatsoever without the prior permission of World Geography Games. Contact: info@world-geography-games.com -->
+
+
+<span><img src='/games/phaser/game-loading.png' width='2' height='2' alt='The game is loading'></span>	
+
+    
+         <div id="font1">.</div>
+        <div id="font2">.</div>
+        <div id="font3">.</div>
+        <div id="geo-game"></div>
+        
+                <!-- app js-->
+        <script  src="/en/world_solar-system.js"></script>
+        <script src="/games/world/solar-system/dist/main.js"></script>
+
+
+
+
+    
+</body>
+</html>

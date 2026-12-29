@@ -1,0 +1,2845 @@
+{
+  "AP": {
+    "stateName": "Andhra Pradesh",
+    "capital": "Amaravati",
+    "districts": [
+      {
+        "id": "adilabad",
+        "name": "Adilabad",
+        "hq": "Adilabad",
+        "lat": 56.8,
+        "lng": 196.4
+      },
+      {
+        "id": "anantapur",
+        "name": "Anantapur",
+        "hq": "Anantapur",
+        "lat": 373.1,
+        "lng": 142.1
+      },
+      {
+        "id": "chittoor",
+        "name": "Chittoor",
+        "hq": "Chittoor",
+        "lat": 456.4,
+        "lng": 208.1
+      },
+      {
+        "id": "cuddapah",
+        "name": "Cuddapah",
+        "hq": "Cuddapah",
+        "lat": 371.9,
+        "lng": 247.6
+      },
+      {
+        "id": "east_godavari",
+        "name": "East Godavari",
+        "hq": "East Godavari",
+        "lat": 279,
+        "lng": 531
+      },
+      {
+        "id": "guntur",
+        "name": "Guntur",
+        "hq": "Guntur",
+        "lat": 328.7,
+        "lng": 402
+      },
+      {
+        "id": "hyderabad",
+        "name": "Hyderabad",
+        "hq": "Hyderabad",
+        "lat": 220.3,
+        "lng": 210.6
+      },
+      {
+        "id": "karimnagar",
+        "name": "Karimnagar",
+        "hq": "Karimnagar",
+        "lat": 114,
+        "lng": 257.5
+      },
+      {
+        "id": "khammam",
+        "name": "Khammam",
+        "hq": "Khammam",
+        "lat": 141.2,
+        "lng": 377.3
+      },
+      {
+        "id": "krishna",
+        "name": "Krishna",
+        "hq": "Krishna",
+        "lat": 333.5,
+        "lng": 422.6
+      },
+      {
+        "id": "kurnool",
+        "name": "Kurnool",
+        "hq": "Kurnool",
+        "lat": 311.1,
+        "lng": 242.8
+      },
+      {
+        "id": "mahbubnagar",
+        "name": "Mahbubnagar",
+        "hq": "Mahbubnagar",
+        "lat": 235.6,
+        "lng": 150.1
+      },
+      {
+        "id": "medak",
+        "name": "Medak",
+        "hq": "Medak",
+        "lat": 165.9,
+        "lng": 143.3
+      },
+      {
+        "id": "nalgonda",
+        "name": "Nalgonda",
+        "hq": "Nalgonda",
+        "lat": 196.8,
+        "lng": 242.2
+      },
+      {
+        "id": "nellore",
+        "name": "Nellore",
+        "hq": "Nellore",
+        "lat": 488.5,
+        "lng": 359.3
+      },
+      {
+        "id": "nizamabad",
+        "name": "Nizamabad",
+        "hq": "Nizamabad",
+        "lat": 119.9,
+        "lng": 191.4
+      },
+      {
+        "id": "prakasam",
+        "name": "Prakasam",
+        "hq": "Prakasam",
+        "lat": 371.5,
+        "lng": 341.2
+      },
+      {
+        "id": "rangareddi",
+        "name": "Rangareddi",
+        "hq": "Rangareddi",
+        "lat": 203.6,
+        "lng": 206.7
+      },
+      {
+        "id": "srikakulam",
+        "name": "Srikakulam",
+        "hq": "Srikakulam",
+        "lat": 105.6,
+        "lng": 729
+      },
+      {
+        "id": "vishakhapatnam",
+        "name": "Vishakhapatnam",
+        "hq": "Vishakhapatnam",
+        "lat": 212.3,
+        "lng": 602.8
+      },
+      {
+        "id": "vizianagaram",
+        "name": "Vizianagaram",
+        "hq": "Vizianagaram",
+        "lat": 107.3,
+        "lng": 641.2
+      },
+      {
+        "id": "warangal",
+        "name": "Warangal",
+        "hq": "Warangal",
+        "lat": 143.4,
+        "lng": 368.3
+      },
+      {
+        "id": "west_godavari",
+        "name": "West Godavari",
+        "hq": "West Godavari",
+        "lat": 222,
+        "lng": 468.4
+      }
+    ]
+  },
+  "BR": {
+    "stateName": "Bihar",
+    "capital": "Patna",
+    "districts": [
+      {
+        "id": "araria",
+        "name": "Araria",
+        "hq": "Araria",
+        "lat": 247.5,
+        "lng": 574.4
+      },
+      {
+        "id": "aurangabad",
+        "name": "Aurangabad",
+        "hq": "Aurangabad",
+        "lat": 439.3,
+        "lng": 255
+      },
+      {
+        "id": "banka",
+        "name": "Banka",
+        "hq": "Banka",
+        "lat": 439.3,
+        "lng": 585.2
+      },
+      {
+        "id": "begusarai",
+        "name": "Begusarai",
+        "hq": "Begusarai",
+        "lat": 359.1,
+        "lng": 465.1
+      },
+      {
+        "id": "bhabua",
+        "name": "Bhabua",
+        "hq": "Bhabua",
+        "lat": 393.8,
+        "lng": 123.9
+      },
+      {
+        "id": "bhagalpur",
+        "name": "Bhagalpur",
+        "hq": "Bhagalpur",
+        "lat": 382,
+        "lng": 572.5
+      },
+      {
+        "id": "bhojpur",
+        "name": "Bhojpur",
+        "hq": "Bhojpur",
+        "lat": 351.3,
+        "lng": 270.4
+      },
+      {
+        "id": "buxar",
+        "name": "Buxar",
+        "hq": "Buxar",
+        "lat": 369.9,
+        "lng": 145.4
+      },
+      {
+        "id": "darbhanga",
+        "name": "Darbhanga",
+        "hq": "Darbhanga",
+        "lat": 247.6,
+        "lng": 386.8
+      },
+      {
+        "id": "gaya",
+        "name": "Gaya",
+        "hq": "Gaya",
+        "lat": 439.8,
+        "lng": 318
+      },
+      {
+        "id": "gopalganj",
+        "name": "Gopalganj",
+        "hq": "Gopalganj",
+        "lat": 221.6,
+        "lng": 211.2
+      },
+      {
+        "id": "jamui",
+        "name": "Jamui",
+        "hq": "Jamui",
+        "lat": 446.9,
+        "lng": 410.4
+      },
+      {
+        "id": "jehanabad",
+        "name": "Jehanabad",
+        "hq": "Jehanabad",
+        "lat": 407.2,
+        "lng": 277.6
+      },
+      {
+        "id": "katihar",
+        "name": "Katihar",
+        "hq": "Katihar",
+        "lat": 351.3,
+        "lng": 701.2
+      },
+      {
+        "id": "khagaria",
+        "name": "Khagaria",
+        "hq": "Khagaria",
+        "lat": 346.9,
+        "lng": 481.9
+      },
+      {
+        "id": "kishanganj",
+        "name": "Kishanganj",
+        "hq": "Kishanganj",
+        "lat": 235.2,
+        "lng": 711.2
+      },
+      {
+        "id": "lakhisarai",
+        "name": "Lakhisarai",
+        "hq": "Lakhisarai",
+        "lat": 401.2,
+        "lng": 434.3
+      },
+      {
+        "id": "madhepura",
+        "name": "Madhepura",
+        "hq": "Madhepura",
+        "lat": 296.5,
+        "lng": 529.8
+      },
+      {
+        "id": "madhubani",
+        "name": "Madhubani",
+        "hq": "Madhubani",
+        "lat": 219,
+        "lng": 436.2
+      },
+      {
+        "id": "munger",
+        "name": "Munger",
+        "hq": "Munger",
+        "lat": 388.2,
+        "lng": 494.4
+      },
+      {
+        "id": "muzaffarpur",
+        "name": "Muzaffarpur",
+        "hq": "Muzaffarpur",
+        "lat": 255.1,
+        "lng": 368.6
+      },
+      {
+        "id": "nalanda",
+        "name": "Nalanda",
+        "hq": "Nalanda",
+        "lat": 384.5,
+        "lng": 348.3
+      },
+      {
+        "id": "nawada",
+        "name": "Nawada",
+        "hq": "Nawada",
+        "lat": 433.6,
+        "lng": 377
+      },
+      {
+        "id": "pashchim_champaran",
+        "name": "Pashchim Champaran",
+        "hq": "Pashchim Champaran",
+        "lat": 101,
+        "lng": 172.3
+      },
+      {
+        "id": "patna",
+        "name": "Patna",
+        "hq": "Patna",
+        "lat": 346.3,
+        "lng": 291.2
+      },
+      {
+        "id": "purba_champaran",
+        "name": "Purba Champaran",
+        "hq": "Purba Champaran",
+        "lat": 169.1,
+        "lng": 268.6
+      },
+      {
+        "id": "purnia",
+        "name": "Purnia",
+        "hq": "Purnia",
+        "lat": 294.2,
+        "lng": 652.4
+      },
+      {
+        "id": "rohtas",
+        "name": "Rohtas",
+        "hq": "Rohtas",
+        "lat": 397.5,
+        "lng": 192.2
+      },
+      {
+        "id": "saharsa",
+        "name": "Saharsa",
+        "hq": "Saharsa",
+        "lat": 299,
+        "lng": 483.5
+      },
+      {
+        "id": "samastipur",
+        "name": "Samastipur",
+        "hq": "Samastipur",
+        "lat": 296.9,
+        "lng": 386.9
+      },
+      {
+        "id": "saran",
+        "name": "Saran",
+        "hq": "Saran",
+        "lat": 279.7,
+        "lng": 276.4
+      },
+      {
+        "id": "sheikhpura",
+        "name": "Sheikhpura",
+        "hq": "Sheikhpura",
+        "lat": 413.6,
+        "lng": 415.5
+      },
+      {
+        "id": "sheohar",
+        "name": "Sheohar",
+        "hq": "Sheohar",
+        "lat": 261.2,
+        "lng": 328.4
+      },
+      {
+        "id": "sitamarhi",
+        "name": "Sitamarhi",
+        "hq": "Sitamarhi",
+        "lat": 192.3,
+        "lng": 379.7
+      },
+      {
+        "id": "siwan",
+        "name": "Siwan",
+        "hq": "Siwan",
+        "lat": 280.2,
+        "lng": 258.1
+      },
+      {
+        "id": "supaul",
+        "name": "Supaul",
+        "hq": "Supaul",
+        "lat": 237.1,
+        "lng": 567.9
+      },
+      {
+        "id": "vaishali",
+        "name": "Vaishali",
+        "hq": "Vaishali",
+        "lat": 313.2,
+        "lng": 299.6
+      }
+    ]
+  },
+  "GJ": {
+    "stateName": "Gujarat",
+    "capital": "Gandhinagar",
+    "districts": [
+      {
+        "id": "ahmadabad",
+        "name": "Ahmadabad",
+        "hq": "Ahmadabad",
+        "lat": 183.3,
+        "lng": 476
+      },
+      {
+        "id": "amreli",
+        "name": "Amreli",
+        "hq": "Amreli",
+        "lat": 471.3,
+        "lng": 391.3
+      },
+      {
+        "id": "anand",
+        "name": "Anand",
+        "hq": "Anand",
+        "lat": 322,
+        "lng": 521.9
+      },
+      {
+        "id": "banas_kantha",
+        "name": "Banas Kantha",
+        "hq": "Banas Kantha",
+        "lat": 61.2,
+        "lng": 482.2
+      },
+      {
+        "id": "bharuch",
+        "name": "Bharuch",
+        "hq": "Bharuch",
+        "lat": 403.5,
+        "lng": 543.6
+      },
+      {
+        "id": "bhavnagar",
+        "name": "Bhavnagar",
+        "hq": "Bhavnagar",
+        "lat": 451.4,
+        "lng": 439.7
+      },
+      {
+        "id": "dahod",
+        "name": "Dahod",
+        "hq": "Dahod",
+        "lat": 189.8,
+        "lng": 661.4
+      },
+      {
+        "id": "gandhinagar",
+        "name": "Gandhinagar",
+        "hq": "Gandhinagar",
+        "lat": 193.7,
+        "lng": 532.6
+      },
+      {
+        "id": "jamnagar",
+        "name": "Jamnagar",
+        "hq": "Jamnagar",
+        "lat": 311.5,
+        "lng": 183.8
+      },
+      {
+        "id": "junagadh",
+        "name": "Junagadh",
+        "hq": "Junagadh",
+        "lat": 477.8,
+        "lng": 349.6
+      },
+      {
+        "id": "kachchh",
+        "name": "Kachchh",
+        "hq": "Kachchh",
+        "lat": 262.4,
+        "lng": 219.3
+      },
+      {
+        "id": "kheda",
+        "name": "Kheda",
+        "hq": "Kheda",
+        "lat": 206.4,
+        "lng": 629.7
+      },
+      {
+        "id": "mahesana",
+        "name": "Mahesana",
+        "hq": "Mahesana",
+        "lat": 122.3,
+        "lng": 557.1
+      },
+      {
+        "id": "narmada",
+        "name": "Narmada",
+        "hq": "Narmada",
+        "lat": 346.4,
+        "lng": 657.4
+      },
+      {
+        "id": "navsari",
+        "name": "Navsari",
+        "hq": "Navsari",
+        "lat": 476.7,
+        "lng": 561.8
+      },
+      {
+        "id": "panch_mahals",
+        "name": "Panch Mahals",
+        "hq": "Panch Mahals",
+        "lat": 189.6,
+        "lng": 654.1
+      },
+      {
+        "id": "patan",
+        "name": "Patan",
+        "hq": "Patan",
+        "lat": 117.2,
+        "lng": 489.4
+      },
+      {
+        "id": "porbandar",
+        "name": "Porbandar",
+        "hq": "Porbandar",
+        "lat": 390.9,
+        "lng": 228.1
+      },
+      {
+        "id": "rajkot",
+        "name": "Rajkot",
+        "hq": "Rajkot",
+        "lat": 219.4,
+        "lng": 370.7
+      },
+      {
+        "id": "sabar_kantha",
+        "name": "Sabar Kantha",
+        "hq": "Sabar Kantha",
+        "lat": 79.5,
+        "lng": 588.8
+      },
+      {
+        "id": "surat",
+        "name": "Surat",
+        "hq": "Surat",
+        "lat": 443.2,
+        "lng": 540.6
+      },
+      {
+        "id": "surendranagar",
+        "name": "Surendranagar",
+        "hq": "Surendranagar",
+        "lat": 183.5,
+        "lng": 472.3
+      },
+      {
+        "id": "the_dangs",
+        "name": "The Dangs",
+        "hq": "The Dangs",
+        "lat": 458.5,
+        "lng": 674.1
+      },
+      {
+        "id": "vadodara",
+        "name": "Vadodara",
+        "hq": "Vadodara",
+        "lat": 257.5,
+        "lng": 622.4
+      },
+      {
+        "id": "valsad",
+        "name": "Valsad",
+        "hq": "Valsad",
+        "lat": 478.6,
+        "lng": 562.5
+      }
+    ]
+  },
+  "HR": {
+    "stateName": "HR",
+    "capital": "Capital",
+    "districts": [
+      {
+        "id": "ambala",
+        "name": "Ambala",
+        "hq": "Ambala",
+        "lat": 106.9,
+        "lng": 624.6
+      },
+      {
+        "id": "bhiwani",
+        "name": "Bhiwani",
+        "hq": "Bhiwani",
+        "lat": 334.5,
+        "lng": 395.7
+      },
+      {
+        "id": "faridabad",
+        "name": "Faridabad",
+        "hq": "Faridabad",
+        "lat": 420,
+        "lng": 687.3
+      },
+      {
+        "id": "fatehabad",
+        "name": "Fatehabad",
+        "hq": "Fatehabad",
+        "lat": 221.7,
+        "lng": 347.2
+      },
+      {
+        "id": "gurgaon",
+        "name": "Gurgaon",
+        "hq": "Gurgaon",
+        "lat": 416.6,
+        "lng": 619.5
+      },
+      {
+        "id": "hisar",
+        "name": "Hisar",
+        "hq": "Hisar",
+        "lat": 258.7,
+        "lng": 383
+      },
+      {
+        "id": "jhajjar",
+        "name": "Jhajjar",
+        "hq": "Jhajjar",
+        "lat": 369.8,
+        "lng": 589.4
+      },
+      {
+        "id": "jind",
+        "name": "Jind",
+        "hq": "Jind",
+        "lat": 217.2,
+        "lng": 437.3
+      },
+      {
+        "id": "kaithal",
+        "name": "Kaithal",
+        "hq": "Kaithal",
+        "lat": 173.5,
+        "lng": 487.7
+      },
+      {
+        "id": "karnal",
+        "name": "Karnal",
+        "hq": "Karnal",
+        "lat": 198.5,
+        "lng": 635.1
+      },
+      {
+        "id": "kurukshetra",
+        "name": "Kurukshetra",
+        "hq": "Kurukshetra",
+        "lat": 163.9,
+        "lng": 583.1
+      },
+      {
+        "id": "mahendragarh",
+        "name": "Mahendragarh",
+        "hq": "Mahendragarh",
+        "lat": 426.8,
+        "lng": 445.2
+      },
+      {
+        "id": "panchkula",
+        "name": "Panchkula",
+        "hq": "Panchkula",
+        "lat": 55.9,
+        "lng": 569.1
+      },
+      {
+        "id": "panipat",
+        "name": "Panipat",
+        "hq": "Panipat",
+        "lat": 270.3,
+        "lng": 576.3
+      },
+      {
+        "id": "rewari",
+        "name": "Rewari",
+        "hq": "Rewari",
+        "lat": 440.7,
+        "lng": 534.6
+      },
+      {
+        "id": "rohtak",
+        "name": "Rohtak",
+        "hq": "Rohtak",
+        "lat": 330.4,
+        "lng": 510.9
+      },
+      {
+        "id": "sirsa",
+        "name": "Sirsa",
+        "hq": "Sirsa",
+        "lat": 198.1,
+        "lng": 140.3
+      },
+      {
+        "id": "sonepat",
+        "name": "Sonepat",
+        "hq": "Sonepat",
+        "lat": 303.2,
+        "lng": 533.8
+      },
+      {
+        "id": "yamuna_nagar",
+        "name": "Yamuna Nagar",
+        "hq": "Yamuna Nagar",
+        "lat": 127.1,
+        "lng": 689.9
+      }
+    ]
+  },
+  "KA": {
+    "stateName": "Karnataka",
+    "capital": "Bengaluru",
+    "districts": [
+      {
+        "id": "bagalkot",
+        "name": "Bagalkot",
+        "hq": "Bagalkot",
+        "lat": 175.1,
+        "lng": 268.2
+      },
+      {
+        "id": "bangalore_rural",
+        "name": "Bangalore Rural",
+        "hq": "Bangalore Rural",
+        "lat": 408.6,
+        "lng": 558.2
+      },
+      {
+        "id": "bangalore_urban",
+        "name": "Bangalore Urban",
+        "hq": "Bangalore Urban",
+        "lat": 429.1,
+        "lng": 585.3
+      },
+      {
+        "id": "belgaum",
+        "name": "Belgaum",
+        "hq": "Belgaum",
+        "lat": 161.6,
+        "lng": 247.2
+      },
+      {
+        "id": "bellary",
+        "name": "Bellary",
+        "hq": "Bellary",
+        "lat": 242.2,
+        "lng": 505.9
+      },
+      {
+        "id": "bidar",
+        "name": "Bidar",
+        "hq": "Bidar",
+        "lat": 55.9,
+        "lng": 551.9
+      },
+      {
+        "id": "bijapur",
+        "name": "Bijapur",
+        "hq": "Bijapur",
+        "lat": 129.1,
+        "lng": 308
+      },
+      {
+        "id": "chamrajnagar",
+        "name": "Chamrajnagar",
+        "hq": "Chamrajnagar",
+        "lat": 493.7,
+        "lng": 542
+      },
+      {
+        "id": "chikmagalur",
+        "name": "Chikmagalur",
+        "hq": "Chikmagalur",
+        "lat": 382.5,
+        "lng": 367.3
+      },
+      {
+        "id": "chitradurga",
+        "name": "Chitradurga",
+        "hq": "Chitradurga",
+        "lat": 298.9,
+        "lng": 459.7
+      },
+      {
+        "id": "dakshin_kannad",
+        "name": "Dakshin Kannad",
+        "hq": "Dakshin Kannad",
+        "lat": 431,
+        "lng": 256.5
+      },
+      {
+        "id": "davanagere",
+        "name": "Davanagere",
+        "hq": "Davanagere",
+        "lat": 307.7,
+        "lng": 362.4
+      },
+      {
+        "id": "dharwad",
+        "name": "Dharwad",
+        "hq": "Dharwad",
+        "lat": 252.7,
+        "lng": 278.4
+      },
+      {
+        "id": "gadag",
+        "name": "Gadag",
+        "hq": "Gadag",
+        "lat": 238.3,
+        "lng": 272.9
+      },
+      {
+        "id": "gulbarga",
+        "name": "Gulbarga",
+        "hq": "Gulbarga",
+        "lat": 107.8,
+        "lng": 450.9
+      },
+      {
+        "id": "hassan",
+        "name": "Hassan",
+        "hq": "Hassan",
+        "lat": 406.1,
+        "lng": 409.4
+      },
+      {
+        "id": "haveri",
+        "name": "Haveri",
+        "hq": "Haveri",
+        "lat": 294,
+        "lng": 256.9
+      },
+      {
+        "id": "kodagu",
+        "name": "Kodagu",
+        "hq": "Kodagu",
+        "lat": 457.3,
+        "lng": 338.5
+      },
+      {
+        "id": "kolar",
+        "name": "Kolar",
+        "hq": "Kolar",
+        "lat": 376.9,
+        "lng": 647.2
+      },
+      {
+        "id": "koppal",
+        "name": "Koppal",
+        "hq": "Koppal",
+        "lat": 229.3,
+        "lng": 365.1
+      },
+      {
+        "id": "mandya",
+        "name": "Mandya",
+        "hq": "Mandya",
+        "lat": 441.2,
+        "lng": 453.9
+      },
+      {
+        "id": "mysore",
+        "name": "Mysore",
+        "hq": "Mysore",
+        "lat": 472,
+        "lng": 406.6
+      },
+      {
+        "id": "raichur",
+        "name": "Raichur",
+        "hq": "Raichur",
+        "lat": 194.2,
+        "lng": 503.4
+      },
+      {
+        "id": "shimoga",
+        "name": "Shimoga",
+        "hq": "Shimoga",
+        "lat": 327.7,
+        "lng": 223
+      },
+      {
+        "id": "tumkur",
+        "name": "Tumkur",
+        "hq": "Tumkur",
+        "lat": 368.7,
+        "lng": 497.5
+      },
+      {
+        "id": "udupi",
+        "name": "Udupi",
+        "hq": "Udupi",
+        "lat": 436.7,
+        "lng": 171.8
+      },
+      {
+        "id": "uttar_kannand",
+        "name": "Uttar Kannand",
+        "hq": "Uttar Kannand",
+        "lat": 371.6,
+        "lng": 127.4
+      }
+    ]
+  },
+  "KL": {
+    "stateName": "Kerala",
+    "capital": "Thiruvananthapuram",
+    "districts": [
+      {
+        "id": "alappuzha",
+        "name": "Alappuzha",
+        "hq": "Alappuzha",
+        "lat": 409.5,
+        "lng": 472.6
+      },
+      {
+        "id": "ernakulam",
+        "name": "Ernakulam",
+        "hq": "Ernakulam",
+        "lat": 378.3,
+        "lng": 466.9
+      },
+      {
+        "id": "idukki",
+        "name": "Idukki",
+        "hq": "Idukki",
+        "lat": 321.9,
+        "lng": 677
+      },
+      {
+        "id": "kannur",
+        "name": "Kannur",
+        "hq": "Kannur",
+        "lat": 147.3,
+        "lng": 196.5
+      },
+      {
+        "id": "kasaragod",
+        "name": "Kasaragod",
+        "hq": "Kasaragod",
+        "lat": 129,
+        "lng": 141.1
+      },
+      {
+        "id": "kollam",
+        "name": "Kollam",
+        "hq": "Kollam",
+        "lat": 454.1,
+        "lng": 622.4
+      },
+      {
+        "id": "kottayam",
+        "name": "Kottayam",
+        "hq": "Kottayam",
+        "lat": 409.6,
+        "lng": 489.3
+      },
+      {
+        "id": "kozhikode",
+        "name": "Kozhikode",
+        "hq": "Kozhikode",
+        "lat": 235.5,
+        "lng": 322
+      },
+      {
+        "id": "malappuram",
+        "name": "Malappuram",
+        "hq": "Malappuram",
+        "lat": 198.3,
+        "lng": 429.1
+      },
+      {
+        "id": "palakkad",
+        "name": "Palakkad",
+        "hq": "Palakkad",
+        "lat": 227.1,
+        "lng": 556.7
+      },
+      {
+        "id": "pattanamtitta",
+        "name": "Pattanamtitta",
+        "hq": "Pattanamtitta",
+        "lat": 417.1,
+        "lng": 665.2
+      },
+      {
+        "id": "thiruvananthapuram",
+        "name": "Thiruvananthapuram",
+        "hq": "Thiruvananthapuram",
+        "lat": 485.8,
+        "lng": 573.8
+      },
+      {
+        "id": "thrissur",
+        "name": "Thrissur",
+        "hq": "Thrissur",
+        "lat": 301,
+        "lng": 378.9
+      },
+      {
+        "id": "wayanad",
+        "name": "Wayanad",
+        "hq": "Wayanad",
+        "lat": 144.2,
+        "lng": 393.8
+      }
+    ]
+  },
+  "MP": {
+    "stateName": "MP",
+    "capital": "Capital",
+    "districts": [
+      {
+        "id": "anuppur",
+        "name": "Anuppur",
+        "hq": "Anuppur",
+        "lat": 373.7,
+        "lng": 683.3
+      },
+      {
+        "id": "ashoknagar",
+        "name": "Ashoknagar",
+        "hq": "Ashoknagar",
+        "lat": 212.9,
+        "lng": 360
+      },
+      {
+        "id": "balaghat",
+        "name": "Balaghat",
+        "hq": "Balaghat",
+        "lat": 434.6,
+        "lng": 584.3
+      },
+      {
+        "id": "barwani",
+        "name": "Barwani",
+        "hq": "Barwani",
+        "lat": 456.3,
+        "lng": 162.5
+      },
+      {
+        "id": "betul",
+        "name": "Betul",
+        "hq": "Betul",
+        "lat": 433.2,
+        "lng": 388.6
+      },
+      {
+        "id": "bhind",
+        "name": "Bhind",
+        "hq": "Bhind",
+        "lat": 62.4,
+        "lng": 422.8
+      },
+      {
+        "id": "bhopal",
+        "name": "Bhopal",
+        "hq": "Bhopal",
+        "lat": 306.3,
+        "lng": 308.1
+      },
+      {
+        "id": "burhanpur",
+        "name": "Burhanpur",
+        "hq": "Burhanpur",
+        "lat": 504.2,
+        "lng": 274.2
+      },
+      {
+        "id": "chhatarpur",
+        "name": "Chhatarpur",
+        "hq": "Chhatarpur",
+        "lat": 178.7,
+        "lng": 543.7
+      },
+      {
+        "id": "chhindwara",
+        "name": "Chhindwara",
+        "hq": "Chhindwara",
+        "lat": 400.1,
+        "lng": 462.3
+      },
+      {
+        "id": "damoh",
+        "name": "Damoh",
+        "hq": "Damoh",
+        "lat": 264.6,
+        "lng": 491.4
+      },
+      {
+        "id": "datia",
+        "name": "Datia",
+        "hq": "Datia",
+        "lat": 108.6,
+        "lng": 427.9
+      },
+      {
+        "id": "dewas",
+        "name": "Dewas",
+        "hq": "Dewas",
+        "lat": 356.5,
+        "lng": 211.6
+      },
+      {
+        "id": "dhar",
+        "name": "Dhar",
+        "hq": "Dhar",
+        "lat": 372.9,
+        "lng": 161.1
+      },
+      {
+        "id": "dindori",
+        "name": "Dindori",
+        "hq": "Dindori",
+        "lat": 364.1,
+        "lng": 606.8
+      },
+      {
+        "id": "east_nimar",
+        "name": "East Nimar",
+        "hq": "East Nimar",
+        "lat": 432.8,
+        "lng": 256.8
+      },
+      {
+        "id": "guna",
+        "name": "Guna",
+        "hq": "Guna",
+        "lat": 203.7,
+        "lng": 312.2
+      },
+      {
+        "id": "gwalior",
+        "name": "Gwalior",
+        "hq": "Gwalior",
+        "lat": 99,
+        "lng": 393.5
+      },
+      {
+        "id": "harda",
+        "name": "Harda",
+        "hq": "Harda",
+        "lat": 418.8,
+        "lng": 306.6
+      },
+      {
+        "id": "hoshangabad",
+        "name": "Hoshangabad",
+        "hq": "Hoshangabad",
+        "lat": 384.1,
+        "lng": 401.5
+      },
+      {
+        "id": "indore",
+        "name": "Indore",
+        "hq": "Indore",
+        "lat": 374.6,
+        "lng": 184.3
+      },
+      {
+        "id": "jabalpur",
+        "name": "Jabalpur",
+        "hq": "Jabalpur",
+        "lat": 343.3,
+        "lng": 506.4
+      },
+      {
+        "id": "jhabua",
+        "name": "Jhabua",
+        "hq": "Jhabua",
+        "lat": 362.6,
+        "lng": 121.8
+      },
+      {
+        "id": "katni",
+        "name": "Katni",
+        "hq": "Katni",
+        "lat": 288.6,
+        "lng": 577
+      },
+      {
+        "id": "mandla",
+        "name": "Mandla",
+        "hq": "Mandla",
+        "lat": 437.6,
+        "lng": 588.9
+      },
+      {
+        "id": "mandsaur",
+        "name": "Mandsaur",
+        "hq": "Mandsaur",
+        "lat": 233.1,
+        "lng": 197.9
+      },
+      {
+        "id": "morena",
+        "name": "Morena",
+        "hq": "Morena",
+        "lat": 55,
+        "lng": 395.7
+      },
+      {
+        "id": "narsinghpur",
+        "name": "Narsinghpur",
+        "hq": "Narsinghpur",
+        "lat": 363.2,
+        "lng": 432.3
+      },
+      {
+        "id": "neemuch",
+        "name": "Neemuch",
+        "hq": "Neemuch",
+        "lat": 209.2,
+        "lng": 151.6
+      },
+      {
+        "id": "panna",
+        "name": "Panna",
+        "hq": "Panna",
+        "lat": 206.3,
+        "lng": 554.9
+      },
+      {
+        "id": "raisen",
+        "name": "Raisen",
+        "hq": "Raisen",
+        "lat": 319.5,
+        "lng": 400.6
+      },
+      {
+        "id": "rajgarh",
+        "name": "Rajgarh",
+        "hq": "Rajgarh",
+        "lat": 274.7,
+        "lng": 267.5
+      },
+      {
+        "id": "ratlam",
+        "name": "Ratlam",
+        "hq": "Ratlam",
+        "lat": 305.1,
+        "lng": 174.2
+      },
+      {
+        "id": "rewa",
+        "name": "Rewa",
+        "hq": "Rewa",
+        "lat": 197.4,
+        "lng": 642.6
+      },
+      {
+        "id": "sagar",
+        "name": "Sagar",
+        "hq": "Sagar",
+        "lat": 274.7,
+        "lng": 397
+      },
+      {
+        "id": "satna",
+        "name": "Satna",
+        "hq": "Satna",
+        "lat": 196.7,
+        "lng": 588.4
+      },
+      {
+        "id": "sehore",
+        "name": "Sehore",
+        "hq": "Sehore",
+        "lat": 324.6,
+        "lng": 304.2
+      },
+      {
+        "id": "seoni",
+        "name": "Seoni",
+        "hq": "Seoni",
+        "lat": 388.9,
+        "lng": 494.7
+      },
+      {
+        "id": "shahdol",
+        "name": "Shahdol",
+        "hq": "Shahdol",
+        "lat": 275.6,
+        "lng": 633.2
+      },
+      {
+        "id": "shajapur",
+        "name": "Shajapur",
+        "hq": "Shajapur",
+        "lat": 289,
+        "lng": 232.4
+      },
+      {
+        "id": "sheopur",
+        "name": "Sheopur",
+        "hq": "Sheopur",
+        "lat": 112.1,
+        "lng": 301.8
+      },
+      {
+        "id": "shivpuri",
+        "name": "Shivpuri",
+        "hq": "Shivpuri",
+        "lat": 138.3,
+        "lng": 344.8
+      },
+      {
+        "id": "sidhi",
+        "name": "Sidhi",
+        "hq": "Sidhi",
+        "lat": 240.3,
+        "lng": 708.5
+      },
+      {
+        "id": "tikamgarh",
+        "name": "Tikamgarh",
+        "hq": "Tikamgarh",
+        "lat": 165.7,
+        "lng": 435.6
+      },
+      {
+        "id": "ujjain",
+        "name": "Ujjain",
+        "hq": "Ujjain",
+        "lat": 318.5,
+        "lng": 193.7
+      },
+      {
+        "id": "umaria",
+        "name": "Umaria",
+        "hq": "Umaria",
+        "lat": 289.8,
+        "lng": 598
+      },
+      {
+        "id": "vidisha",
+        "name": "Vidisha",
+        "hq": "Vidisha",
+        "lat": 277,
+        "lng": 323.9
+      },
+      {
+        "id": "west_nimar",
+        "name": "West Nimar",
+        "hq": "West Nimar",
+        "lat": 422.3,
+        "lng": 221.3
+      }
+    ]
+  },
+  "MH": {
+    "stateName": "Maharashtra",
+    "capital": "Mumbai",
+    "districts": [
+      {
+        "id": "ahmednagar",
+        "name": "Ahmednagar",
+        "hq": "Ahmednagar",
+        "lat": 211.2,
+        "lng": 213.8
+      },
+      {
+        "id": "akola",
+        "name": "Akola",
+        "hq": "Akola",
+        "lat": 116.4,
+        "lng": 424.8
+      },
+      {
+        "id": "amravati",
+        "name": "Amravati",
+        "hq": "Amravati",
+        "lat": 74.8,
+        "lng": 457.4
+      },
+      {
+        "id": "aurangabad",
+        "name": "Aurangabad",
+        "hq": "Aurangabad",
+        "lat": 159,
+        "lng": 313.1
+      },
+      {
+        "id": "bhandara",
+        "name": "Bhandara",
+        "hq": "Bhandara",
+        "lat": 95.5,
+        "lng": 690.1
+      },
+      {
+        "id": "bid",
+        "name": "Bid",
+        "hq": "Bid",
+        "lat": 252.4,
+        "lng": 295.7
+      },
+      {
+        "id": "buldana",
+        "name": "Buldana",
+        "hq": "Buldana",
+        "lat": 111.1,
+        "lng": 396
+      },
+      {
+        "id": "chandrapur",
+        "name": "Chandrapur",
+        "hq": "Chandrapur",
+        "lat": 157.5,
+        "lng": 646.9
+      },
+      {
+        "id": "dhule",
+        "name": "Dhule",
+        "hq": "Dhule",
+        "lat": 85.2,
+        "lng": 244.8
+      },
+      {
+        "id": "garhchiroli",
+        "name": "Garhchiroli",
+        "hq": "Garhchiroli",
+        "lat": 147.1,
+        "lng": 708.9
+      },
+      {
+        "id": "gondiya",
+        "name": "Gondiya",
+        "hq": "Gondiya",
+        "lat": 85.6,
+        "lng": 680.8
+      },
+      {
+        "id": "greater_bombay",
+        "name": "Greater Bombay",
+        "hq": "Greater Bombay",
+        "lat": 275.7,
+        "lng": 74.3
+      },
+      {
+        "id": "hingoli",
+        "name": "Hingoli",
+        "hq": "Hingoli",
+        "lat": 209.3,
+        "lng": 419.5
+      },
+      {
+        "id": "jalgaon",
+        "name": "Jalgaon",
+        "hq": "Jalgaon",
+        "lat": 101.6,
+        "lng": 275.3
+      },
+      {
+        "id": "jalna",
+        "name": "Jalna",
+        "hq": "Jalna",
+        "lat": 160.4,
+        "lng": 339.2
+      },
+      {
+        "id": "kolhapur",
+        "name": "Kolhapur",
+        "hq": "Kolhapur",
+        "lat": 427.3,
+        "lng": 162.2
+      },
+      {
+        "id": "latur",
+        "name": "Latur",
+        "hq": "Latur",
+        "lat": 300.7,
+        "lng": 418.6
+      },
+      {
+        "id": "nagpur",
+        "name": "Nagpur",
+        "hq": "Nagpur",
+        "lat": 80.3,
+        "lng": 605.2
+      },
+      {
+        "id": "nanded",
+        "name": "Nanded",
+        "hq": "Nanded",
+        "lat": 216,
+        "lng": 504.8
+      },
+      {
+        "id": "nandurbar",
+        "name": "Nandurbar",
+        "hq": "Nandurbar",
+        "lat": 54.5,
+        "lng": 209.3
+      },
+      {
+        "id": "nashik",
+        "name": "Nashik",
+        "hq": "Nashik",
+        "lat": 144,
+        "lng": 185.5
+      },
+      {
+        "id": "osmanabad",
+        "name": "Osmanabad",
+        "hq": "Osmanabad",
+        "lat": 313,
+        "lng": 308.4
+      },
+      {
+        "id": "parbhani",
+        "name": "Parbhani",
+        "hq": "Parbhani",
+        "lat": 219.9,
+        "lng": 389.6
+      },
+      {
+        "id": "pune",
+        "name": "Pune",
+        "hq": "Pune",
+        "lat": 258.7,
+        "lng": 162.8
+      },
+      {
+        "id": "raigarh",
+        "name": "Raigarh",
+        "hq": "Raigarh",
+        "lat": 358.5,
+        "lng": 95.3
+      },
+      {
+        "id": "ratnagiri",
+        "name": "Ratnagiri",
+        "hq": "Ratnagiri",
+        "lat": 376.3,
+        "lng": 99
+      },
+      {
+        "id": "sangli",
+        "name": "Sangli",
+        "hq": "Sangli",
+        "lat": 391.7,
+        "lng": 248.6
+      },
+      {
+        "id": "satara",
+        "name": "Satara",
+        "hq": "Satara",
+        "lat": 348.6,
+        "lng": 166.1
+      },
+      {
+        "id": "sindhudurg",
+        "name": "Sindhudurg",
+        "hq": "Sindhudurg",
+        "lat": 523.7,
+        "lng": 129.4
+      },
+      {
+        "id": "solapur",
+        "name": "Solapur",
+        "hq": "Solapur",
+        "lat": 321,
+        "lng": 274.2
+      },
+      {
+        "id": "thane",
+        "name": "Thane",
+        "hq": "Thane",
+        "lat": 250.3,
+        "lng": 70.2
+      },
+      {
+        "id": "wardha",
+        "name": "Wardha",
+        "hq": "Wardha",
+        "lat": 106.2,
+        "lng": 507.8
+      },
+      {
+        "id": "washim",
+        "name": "Washim",
+        "hq": "Washim",
+        "lat": 151.7,
+        "lng": 468.8
+      },
+      {
+        "id": "yavatmal",
+        "name": "Yavatmal",
+        "hq": "Yavatmal",
+        "lat": 157.1,
+        "lng": 522.6
+      }
+    ]
+  },
+  "PB": {
+    "stateName": "Punjab",
+    "capital": "Chandigarh",
+    "districts": [
+      {
+        "id": "amritsar",
+        "name": "Amritsar",
+        "hq": "Amritsar",
+        "lat": 139.5,
+        "lng": 285.3
+      },
+      {
+        "id": "bathinda",
+        "name": "Bathinda",
+        "hq": "Bathinda",
+        "lat": 384.7,
+        "lng": 349.4
+      },
+      {
+        "id": "faridkot",
+        "name": "Faridkot",
+        "hq": "Faridkot",
+        "lat": 352.7,
+        "lng": 289.7
+      },
+      {
+        "id": "fatehgarh_sahib",
+        "name": "Fatehgarh Sahib",
+        "hq": "Fatehgarh Sahib",
+        "lat": 329.1,
+        "lng": 599.9
+      },
+      {
+        "id": "firozpur",
+        "name": "Firozpur",
+        "hq": "Firozpur",
+        "lat": 285.1,
+        "lng": 320
+      },
+      {
+        "id": "gurdaspur",
+        "name": "Gurdaspur",
+        "hq": "Gurdaspur",
+        "lat": 68.7,
+        "lng": 502.8
+      },
+      {
+        "id": "hoshiarpur",
+        "name": "Hoshiarpur",
+        "hq": "Hoshiarpur",
+        "lat": 134.7,
+        "lng": 439
+      },
+      {
+        "id": "jalandhar",
+        "name": "Jalandhar",
+        "hq": "Jalandhar",
+        "lat": 210.2,
+        "lng": 450.7
+      },
+      {
+        "id": "kapurthala",
+        "name": "Kapurthala",
+        "hq": "Kapurthala",
+        "lat": 249.1,
+        "lng": 485.6
+      },
+      {
+        "id": "ludhiana",
+        "name": "Ludhiana",
+        "hq": "Ludhiana",
+        "lat": 307.8,
+        "lng": 514.2
+      },
+      {
+        "id": "mansa",
+        "name": "Mansa",
+        "hq": "Mansa",
+        "lat": 448.3,
+        "lng": 436.6
+      },
+      {
+        "id": "moga",
+        "name": "Moga",
+        "hq": "Moga",
+        "lat": 311.5,
+        "lng": 387.2
+      },
+      {
+        "id": "muktsar",
+        "name": "Muktsar",
+        "hq": "Muktsar",
+        "lat": 363.8,
+        "lng": 200
+      },
+      {
+        "id": "nawan_shehar",
+        "name": "Nawan Shehar",
+        "hq": "Nawan Shehar",
+        "lat": 269.8,
+        "lng": 500.1
+      },
+      {
+        "id": "patiala",
+        "name": "Patiala",
+        "hq": "Patiala",
+        "lat": 364.9,
+        "lng": 711.6
+      },
+      {
+        "id": "rupnagar",
+        "name": "Rupnagar",
+        "hq": "Rupnagar",
+        "lat": 243.4,
+        "lng": 615.5
+      },
+      {
+        "id": "sangrur",
+        "name": "Sangrur",
+        "hq": "Sangrur",
+        "lat": 362.9,
+        "lng": 496.7
+      }
+    ]
+  },
+  "RJ": {
+    "stateName": "Rajasthan",
+    "capital": "Jaipur",
+    "districts": [
+      {
+        "id": "ajmer",
+        "name": "Ajmer",
+        "hq": "Ajmer",
+        "lat": 352.6,
+        "lng": 410.3
+      },
+      {
+        "id": "alwar",
+        "name": "Alwar",
+        "hq": "Alwar",
+        "lat": 190.1,
+        "lng": 628.5
+      },
+      {
+        "id": "banswara",
+        "name": "Banswara",
+        "hq": "Banswara",
+        "lat": 487,
+        "lng": 447.4
+      },
+      {
+        "id": "baran",
+        "name": "Baran",
+        "hq": "Baran",
+        "lat": 382.4,
+        "lng": 608.1
+      },
+      {
+        "id": "barmer",
+        "name": "Barmer",
+        "hq": "Barmer",
+        "lat": 309.4,
+        "lng": 215.7
+      },
+      {
+        "id": "bharatpur",
+        "name": "Bharatpur",
+        "hq": "Bharatpur",
+        "lat": 219.3,
+        "lng": 655.5
+      },
+      {
+        "id": "bhilwara",
+        "name": "Bhilwara",
+        "hq": "Bhilwara",
+        "lat": 346.9,
+        "lng": 440.7
+      },
+      {
+        "id": "bikaner",
+        "name": "Bikaner",
+        "hq": "Bikaner",
+        "lat": 134,
+        "lng": 392.7
+      },
+      {
+        "id": "bundi",
+        "name": "Bundi",
+        "hq": "Bundi",
+        "lat": 352.4,
+        "lng": 565.4
+      },
+      {
+        "id": "chittaurgarh",
+        "name": "Chittaurgarh",
+        "hq": "Chittaurgarh",
+        "lat": 410.1,
+        "lng": 520.9
+      },
+      {
+        "id": "churu",
+        "name": "Churu",
+        "hq": "Churu",
+        "lat": 138.3,
+        "lng": 520.2
+      },
+      {
+        "id": "dausa",
+        "name": "Dausa",
+        "hq": "Dausa",
+        "lat": 258.6,
+        "lng": 631.7
+      },
+      {
+        "id": "dhaulpur",
+        "name": "Dhaulpur",
+        "hq": "Dhaulpur",
+        "lat": 277.7,
+        "lng": 727.5
+      },
+      {
+        "id": "dungarpur",
+        "name": "Dungarpur",
+        "hq": "Dungarpur",
+        "lat": 479.5,
+        "lng": 420.9
+      },
+      {
+        "id": "ganganagar",
+        "name": "Ganganagar",
+        "hq": "Ganganagar",
+        "lat": 69.5,
+        "lng": 401.3
+      },
+      {
+        "id": "hanumangarh",
+        "name": "Hanumangarh",
+        "hq": "Hanumangarh",
+        "lat": 71.4,
+        "lng": 438.3
+      },
+      {
+        "id": "jaipur",
+        "name": "Jaipur",
+        "hq": "Jaipur",
+        "lat": 218.8,
+        "lng": 575.8
+      },
+      {
+        "id": "jaisalmer",
+        "name": "Jaisalmer",
+        "hq": "Jaisalmer",
+        "lat": 226.4,
+        "lng": 170.9
+      },
+      {
+        "id": "jalor",
+        "name": "Jalor",
+        "hq": "Jalor",
+        "lat": 361.3,
+        "lng": 323.2
+      },
+      {
+        "id": "jhalawar",
+        "name": "Jhalawar",
+        "hq": "Jhalawar",
+        "lat": 420.7,
+        "lng": 590.7
+      },
+      {
+        "id": "jhunjhunun",
+        "name": "Jhunjhunun",
+        "hq": "Jhunjhunun",
+        "lat": 170,
+        "lng": 537.8
+      },
+      {
+        "id": "jodhpur",
+        "name": "Jodhpur",
+        "hq": "Jodhpur",
+        "lat": 232.9,
+        "lng": 300
+      },
+      {
+        "id": "karauli",
+        "name": "Karauli",
+        "hq": "Karauli",
+        "lat": 287,
+        "lng": 638.3
+      },
+      {
+        "id": "kota",
+        "name": "Kota",
+        "hq": "Kota",
+        "lat": 354.1,
+        "lng": 602.3
+      },
+      {
+        "id": "nagaur",
+        "name": "Nagaur",
+        "hq": "Nagaur",
+        "lat": 228.4,
+        "lng": 456.2
+      },
+      {
+        "id": "pali",
+        "name": "Pali",
+        "hq": "Pali",
+        "lat": 311.7,
+        "lng": 428.2
+      },
+      {
+        "id": "rajsamand",
+        "name": "Rajsamand",
+        "hq": "Rajsamand",
+        "lat": 352.7,
+        "lng": 419.4
+      },
+      {
+        "id": "sawai_madhopur",
+        "name": "Sawai Madhopur",
+        "hq": "Sawai Madhopur",
+        "lat": 302.4,
+        "lng": 635.9
+      },
+      {
+        "id": "sikar",
+        "name": "Sikar",
+        "hq": "Sikar",
+        "lat": 192,
+        "lng": 486.8
+      },
+      {
+        "id": "sirohi",
+        "name": "Sirohi",
+        "hq": "Sirohi",
+        "lat": 392.8,
+        "lng": 320.7
+      },
+      {
+        "id": "tonk",
+        "name": "Tonk",
+        "hq": "Tonk",
+        "lat": 304.4,
+        "lng": 508.4
+      },
+      {
+        "id": "udaipur",
+        "name": "Udaipur",
+        "hq": "Udaipur",
+        "lat": 405.5,
+        "lng": 371.5
+      }
+    ]
+  },
+  "TN": {
+    "stateName": "Tamil Nadu",
+    "capital": "Chennai",
+    "districts": [
+      {
+        "id": "ariyalur",
+        "name": "Ariyalur",
+        "hq": "Ariyalur",
+        "lat": 246.2,
+        "lng": 566.6
+      },
+      {
+        "id": "chennai",
+        "name": "Chennai",
+        "hq": "Chennai",
+        "lat": 91.5,
+        "lng": 720.5
+      },
+      {
+        "id": "coimbatore",
+        "name": "Coimbatore",
+        "hq": "Coimbatore",
+        "lat": 248.4,
+        "lng": 206.3
+      },
+      {
+        "id": "cuddalore",
+        "name": "Cuddalore",
+        "hq": "Cuddalore",
+        "lat": 204.1,
+        "lng": 630.1
+      },
+      {
+        "id": "dharmapuri",
+        "name": "Dharmapuri",
+        "hq": "Dharmapuri",
+        "lat": 114.1,
+        "lng": 341.7
+      },
+      {
+        "id": "dindigul",
+        "name": "Dindigul",
+        "hq": "Dindigul",
+        "lat": 298.6,
+        "lng": 379.7
+      },
+      {
+        "id": "erode",
+        "name": "Erode",
+        "hq": "Erode",
+        "lat": 198.3,
+        "lng": 295.6
+      },
+      {
+        "id": "kancheepuram",
+        "name": "Kancheepuram",
+        "hq": "Kancheepuram",
+        "lat": 172.7,
+        "lng": 673.7
+      },
+      {
+        "id": "kanniyakumari",
+        "name": "Kanniyakumari",
+        "hq": "Kanniyakumari",
+        "lat": 545.2,
+        "lng": 280.8
+      },
+      {
+        "id": "karur",
+        "name": "Karur",
+        "hq": "Karur",
+        "lat": 276.7,
+        "lng": 359
+      },
+      {
+        "id": "madurai",
+        "name": "Madurai",
+        "hq": "Madurai",
+        "lat": 345.8,
+        "lng": 412.7
+      },
+      {
+        "id": "nagapattinam",
+        "name": "Nagapattinam",
+        "hq": "Nagapattinam",
+        "lat": 291.1,
+        "lng": 634
+      },
+      {
+        "id": "namakkal",
+        "name": "Namakkal",
+        "hq": "Namakkal",
+        "lat": 230.4,
+        "lng": 424.8
+      },
+      {
+        "id": "nilgiris",
+        "name": "Nilgiris",
+        "hq": "Nilgiris",
+        "lat": 221,
+        "lng": 112.4
+      },
+      {
+        "id": "perambalur",
+        "name": "Perambalur",
+        "hq": "Perambalur",
+        "lat": 238.4,
+        "lng": 493.8
+      },
+      {
+        "id": "pudukkottai",
+        "name": "Pudukkottai",
+        "hq": "Pudukkottai",
+        "lat": 313.5,
+        "lng": 470.9
+      },
+      {
+        "id": "ramanathapuram",
+        "name": "Ramanathapuram",
+        "hq": "Ramanathapuram",
+        "lat": 454.8,
+        "lng": 412.5
+      },
+      {
+        "id": "salem",
+        "name": "Salem",
+        "hq": "Salem",
+        "lat": 196,
+        "lng": 389.6
+      },
+      {
+        "id": "sivaganga",
+        "name": "Sivaganga",
+        "hq": "Sivaganga",
+        "lat": 338.7,
+        "lng": 430.8
+      },
+      {
+        "id": "thanjavur",
+        "name": "Thanjavur",
+        "hq": "Thanjavur",
+        "lat": 343.7,
+        "lng": 600.6
+      },
+      {
+        "id": "theni",
+        "name": "Theni",
+        "hq": "Theni",
+        "lat": 354.1,
+        "lng": 289.2
+      },
+      {
+        "id": "thiruvallur",
+        "name": "Thiruvallur",
+        "hq": "Thiruvallur",
+        "lat": 63.5,
+        "lng": 732.5
+      },
+      {
+        "id": "thiruvarur",
+        "name": "Thiruvarur",
+        "hq": "Thiruvarur",
+        "lat": 346.6,
+        "lng": 631.9
+      },
+      {
+        "id": "thoothukudi",
+        "name": "Thoothukudi",
+        "hq": "Thoothukudi",
+        "lat": 496.9,
+        "lng": 372.1
+      },
+      {
+        "id": "tiruchchirappalli",
+        "name": "Tiruchchirappalli",
+        "hq": "Tiruchchirappalli",
+        "lat": 249.1,
+        "lng": 434
+      },
+      {
+        "id": "tirunelveli_kattabo",
+        "name": "Tirunelveli Kattabo",
+        "hq": "Tirunelveli Kattabo",
+        "lat": 522.8,
+        "lng": 347.3
+      },
+      {
+        "id": "tiruvannamalai",
+        "name": "Tiruvannamalai",
+        "hq": "Tiruvannamalai",
+        "lat": 115.5,
+        "lng": 594.4
+      },
+      {
+        "id": "vellore",
+        "name": "Vellore",
+        "hq": "Vellore",
+        "lat": 87.2,
+        "lng": 623.7
+      },
+      {
+        "id": "villupuram",
+        "name": "Villupuram",
+        "hq": "Villupuram",
+        "lat": 173.1,
+        "lng": 671
+      },
+      {
+        "id": "virudhunagar",
+        "name": "Virudhunagar",
+        "hq": "Virudhunagar",
+        "lat": 394.3,
+        "lng": 371.3
+      }
+    ]
+  },
+  "UP": {
+    "stateName": "Uttar Pradesh",
+    "capital": "Lucknow",
+    "districts": [
+      {
+        "id": "agra",
+        "name": "Agra",
+        "hq": "Agra",
+        "lat": 291.1,
+        "lng": 136.3
+      },
+      {
+        "id": "aligarh",
+        "name": "Aligarh",
+        "hq": "Aligarh",
+        "lat": 224.7,
+        "lng": 130.8
+      },
+      {
+        "id": "allahabad",
+        "name": "Allahabad",
+        "hq": "Allahabad",
+        "lat": 405,
+        "lng": 496.2
+      },
+      {
+        "id": "ambedkar_nagar",
+        "name": "Ambedkar Nagar",
+        "hq": "Ambedkar Nagar",
+        "lat": 340.1,
+        "lng": 553.3
+      },
+      {
+        "id": "auraiya",
+        "name": "Auraiya",
+        "hq": "Auraiya",
+        "lat": 315.5,
+        "lng": 268.5
+      },
+      {
+        "id": "azamgarh",
+        "name": "Azamgarh",
+        "hq": "Azamgarh",
+        "lat": 353.2,
+        "lng": 586.6
+      },
+      {
+        "id": "badaun",
+        "name": "Badaun",
+        "hq": "Badaun",
+        "lat": 199.1,
+        "lng": 224.2
+      },
+      {
+        "id": "baghpat",
+        "name": "Baghpat",
+        "hq": "Baghpat",
+        "lat": 145.4,
+        "lng": 98.7
+      },
+      {
+        "id": "bahraich",
+        "name": "Bahraich",
+        "hq": "Bahraich",
+        "lat": 236.5,
+        "lng": 475.1
+      },
+      {
+        "id": "ballia",
+        "name": "Ballia",
+        "hq": "Ballia",
+        "lat": 371.3,
+        "lng": 666.1
+      },
+      {
+        "id": "balrampur",
+        "name": "Balrampur",
+        "hq": "Balrampur",
+        "lat": 249.9,
+        "lng": 524.5
+      },
+      {
+        "id": "banda",
+        "name": "Banda",
+        "hq": "Banda",
+        "lat": 397.1,
+        "lng": 371.7
+      },
+      {
+        "id": "bara_banki",
+        "name": "Bara Banki",
+        "hq": "Bara Banki",
+        "lat": 285.3,
+        "lng": 438.7
+      },
+      {
+        "id": "bareilly",
+        "name": "Bareilly",
+        "hq": "Bareilly",
+        "lat": 170.8,
+        "lng": 283.5
+      },
+      {
+        "id": "basti",
+        "name": "Basti",
+        "hq": "Basti",
+        "lat": 309.1,
+        "lng": 564.4
+      },
+      {
+        "id": "bijnor",
+        "name": "Bijnor",
+        "hq": "Bijnor",
+        "lat": 102.5,
+        "lng": 179.6
+      },
+      {
+        "id": "bulandshahr",
+        "name": "Bulandshahr",
+        "hq": "Bulandshahr",
+        "lat": 182.1,
+        "lng": 142.4
+      },
+      {
+        "id": "chandauli",
+        "name": "Chandauli",
+        "hq": "Chandauli",
+        "lat": 421.1,
+        "lng": 610
+      },
+      {
+        "id": "chitrakoot",
+        "name": "Chitrakoot",
+        "hq": "Chitrakoot",
+        "lat": 421.4,
+        "lng": 418
+      },
+      {
+        "id": "deoria",
+        "name": "Deoria",
+        "hq": "Deoria",
+        "lat": 329.5,
+        "lng": 666.4
+      },
+      {
+        "id": "etah",
+        "name": "Etah",
+        "hq": "Etah",
+        "lat": 232.3,
+        "lng": 202.3
+      },
+      {
+        "id": "etawah",
+        "name": "Etawah",
+        "hq": "Etawah",
+        "lat": 310.2,
+        "lng": 250.7
+      },
+      {
+        "id": "faizabad",
+        "name": "Faizabad",
+        "hq": "Faizabad",
+        "lat": 324.5,
+        "lng": 492.5
+      },
+      {
+        "id": "farrukhabad",
+        "name": "Farrukhabad",
+        "hq": "Farrukhabad",
+        "lat": 257.2,
+        "lng": 252.5
+      },
+      {
+        "id": "fatehpur",
+        "name": "Fatehpur",
+        "hq": "Fatehpur",
+        "lat": 368.6,
+        "lng": 373.5
+      },
+      {
+        "id": "firozabad",
+        "name": "Firozabad",
+        "hq": "Firozabad",
+        "lat": 272.9,
+        "lng": 200.2
+      },
+      {
+        "id": "gautam_buddha_nagar",
+        "name": "Gautam Buddha Nagar",
+        "hq": "Gautam Buddha Nagar",
+        "lat": 184.1,
+        "lng": 89
+      },
+      {
+        "id": "ghaziabad",
+        "name": "Ghaziabad",
+        "hq": "Ghaziabad",
+        "lat": 167.7,
+        "lng": 99
+      },
+      {
+        "id": "ghazipur",
+        "name": "Ghazipur",
+        "hq": "Ghazipur",
+        "lat": 395.1,
+        "lng": 651.4
+      },
+      {
+        "id": "gonda",
+        "name": "Gonda",
+        "hq": "Gonda",
+        "lat": 277.1,
+        "lng": 498.5
+      },
+      {
+        "id": "gorakhpur",
+        "name": "Gorakhpur",
+        "hq": "Gorakhpur",
+        "lat": 312.3,
+        "lng": 611.6
+      },
+      {
+        "id": "hamirpur",
+        "name": "Hamirpur",
+        "hq": "Hamirpur",
+        "lat": 380.2,
+        "lng": 320.7
+      },
+      {
+        "id": "hardoi",
+        "name": "Hardoi",
+        "hq": "Hardoi",
+        "lat": 251.4,
+        "lng": 330.8
+      },
+      {
+        "id": "hathras",
+        "name": "Hathras",
+        "hq": "Hathras",
+        "lat": 249.6,
+        "lng": 186.7
+      },
+      {
+        "id": "jalaun",
+        "name": "Jalaun",
+        "hq": "Jalaun",
+        "lat": 352.6,
+        "lng": 260.6
+      },
+      {
+        "id": "jaunpur",
+        "name": "Jaunpur",
+        "hq": "Jaunpur",
+        "lat": 371.9,
+        "lng": 556.9
+      },
+      {
+        "id": "jhansi",
+        "name": "Jhansi",
+        "hq": "Jhansi",
+        "lat": 389.4,
+        "lng": 229.2
+      },
+      {
+        "id": "jyotiba_phule_nagar",
+        "name": "Jyotiba Phule Nagar",
+        "hq": "Jyotiba Phule Nagar",
+        "lat": 147.1,
+        "lng": 202.4
+      },
+      {
+        "id": "kannauj",
+        "name": "Kannauj",
+        "hq": "Kannauj",
+        "lat": 294.4,
+        "lng": 272.9
+      },
+      {
+        "id": "kanpur_dehat",
+        "name": "Kanpur Dehat",
+        "hq": "Kanpur Dehat",
+        "lat": 313.9,
+        "lng": 323.4
+      },
+      {
+        "id": "kanpur",
+        "name": "Kanpur",
+        "hq": "Kanpur",
+        "lat": 337.7,
+        "lng": 348
+      },
+      {
+        "id": "kaushambi",
+        "name": "Kaushambi",
+        "hq": "Kaushambi",
+        "lat": 400.2,
+        "lng": 442.2
+      },
+      {
+        "id": "kushinagar",
+        "name": "Kushinagar",
+        "hq": "Kushinagar",
+        "lat": 289.1,
+        "lng": 668.7
+      },
+      {
+        "id": "lakhimpur_kheri",
+        "name": "Lakhimpur Kheri",
+        "hq": "Lakhimpur Kheri",
+        "lat": 186.6,
+        "lng": 376.8
+      },
+      {
+        "id": "lalitpur",
+        "name": "Lalitpur",
+        "hq": "Lalitpur",
+        "lat": 451.3,
+        "lng": 198.5
+      },
+      {
+        "id": "lucknow",
+        "name": "Lucknow",
+        "hq": "Lucknow",
+        "lat": 299,
+        "lng": 406.7
+      },
+      {
+        "id": "maharajganj",
+        "name": "Maharajganj",
+        "hq": "Maharajganj",
+        "lat": 275.5,
+        "lng": 646
+      },
+      {
+        "id": "mahoba",
+        "name": "Mahoba",
+        "hq": "Mahoba",
+        "lat": 415.8,
+        "lng": 323.5
+      },
+      {
+        "id": "mainpuri",
+        "name": "Mainpuri",
+        "hq": "Mainpuri",
+        "lat": 276.4,
+        "lng": 226.7
+      },
+      {
+        "id": "mathura",
+        "name": "Mathura",
+        "hq": "Mathura",
+        "lat": 290.2,
+        "lng": 141.7
+      },
+      {
+        "id": "mau",
+        "name": "Mau",
+        "hq": "Mau",
+        "lat": 366.6,
+        "lng": 641.2
+      },
+      {
+        "id": "meerut",
+        "name": "Meerut",
+        "hq": "Meerut",
+        "lat": 140.5,
+        "lng": 150.7
+      },
+      {
+        "id": "mirzapur",
+        "name": "Mirzapur",
+        "hq": "Mirzapur",
+        "lat": 440,
+        "lng": 526.6
+      },
+      {
+        "id": "moradabad",
+        "name": "Moradabad",
+        "hq": "Moradabad",
+        "lat": 139.2,
+        "lng": 212.1
+      },
+      {
+        "id": "muzaffarnagar",
+        "name": "Muzaffarnagar",
+        "hq": "Muzaffarnagar",
+        "lat": 106.9,
+        "lng": 139.9
+      },
+      {
+        "id": "pilibhit",
+        "name": "Pilibhit",
+        "hq": "Pilibhit",
+        "lat": 168.6,
+        "lng": 301.2
+      },
+      {
+        "id": "pratapgarh",
+        "name": "Pratapgarh",
+        "hq": "Pratapgarh",
+        "lat": 374.9,
+        "lng": 470.3
+      },
+      {
+        "id": "rae_bareli",
+        "name": "Rae Bareli",
+        "hq": "Rae Bareli",
+        "lat": 340.5,
+        "lng": 429.9
+      },
+      {
+        "id": "rampur",
+        "name": "Rampur",
+        "hq": "Rampur",
+        "lat": 148.1,
+        "lng": 237.8
+      },
+      {
+        "id": "saharanpur",
+        "name": "Saharanpur",
+        "hq": "Saharanpur",
+        "lat": 54.8,
+        "lng": 108.2
+      },
+      {
+        "id": "sant_kabir_nagar",
+        "name": "Sant Kabir Nagar",
+        "hq": "Sant Kabir Nagar",
+        "lat": 306.9,
+        "lng": 602
+      },
+      {
+        "id": "sant_ravi_das_nagar",
+        "name": "Sant Ravi Das Nagar",
+        "hq": "Sant Ravi Das Nagar",
+        "lat": 421.5,
+        "lng": 536.4
+      },
+      {
+        "id": "shahjahanpur",
+        "name": "Shahjahanpur",
+        "hq": "Shahjahanpur",
+        "lat": 206.4,
+        "lng": 354.5
+      },
+      {
+        "id": "shravasti",
+        "name": "Shravasti",
+        "hq": "Shravasti",
+        "lat": 242.7,
+        "lng": 484.4
+      },
+      {
+        "id": "siddharth_nagar",
+        "name": "Siddharth Nagar",
+        "hq": "Siddharth Nagar",
+        "lat": 272.8,
+        "lng": 567
+      },
+      {
+        "id": "sitapur",
+        "name": "Sitapur",
+        "hq": "Sitapur",
+        "lat": 243.8,
+        "lng": 410.4
+      },
+      {
+        "id": "sonbhadra",
+        "name": "Sonbhadra",
+        "hq": "Sonbhadra",
+        "lat": 472.7,
+        "lng": 592.8
+      },
+      {
+        "id": "sultanpur",
+        "name": "Sultanpur",
+        "hq": "Sultanpur",
+        "lat": 337.8,
+        "lng": 466.5
+      },
+      {
+        "id": "unnao",
+        "name": "Unnao",
+        "hq": "Unnao",
+        "lat": 308.1,
+        "lng": 348.3
+      },
+      {
+        "id": "varanasi",
+        "name": "Varanasi",
+        "hq": "Varanasi",
+        "lat": 419.3,
+        "lng": 596.7
+      }
+    ]
+  },
+  "WB": {
+    "stateName": "West Bengal",
+    "capital": "Kolkata",
+    "districts": [
+      {
+        "id": "bankura",
+        "name": "Bankura",
+        "hq": "Bankura",
+        "lat": 364.7,
+        "lng": 241.8
+      },
+      {
+        "id": "barddhaman",
+        "name": "Barddhaman",
+        "hq": "Barddhaman",
+        "lat": 343.2,
+        "lng": 241.1
+      },
+      {
+        "id": "birbhum",
+        "name": "Birbhum",
+        "hq": "Birbhum",
+        "lat": 282.8,
+        "lng": 390.6
+      },
+      {
+        "id": "dakshin_dinajpur",
+        "name": "Dakshin Dinajpur",
+        "hq": "Dakshin Dinajpur",
+        "lat": 195,
+        "lng": 500.9
+      },
+      {
+        "id": "darjiling",
+        "name": "Darjiling",
+        "hq": "Darjiling",
+        "lat": 63,
+        "lng": 445.7
+      },
+      {
+        "id": "east_midnapore",
+        "name": "East Midnapore",
+        "hq": "East Midnapore",
+        "lat": 503.4,
+        "lng": 448.1
+      },
+      {
+        "id": "haora",
+        "name": "Haora",
+        "hq": "Haora",
+        "lat": 469,
+        "lng": 412.2
+      },
+      {
+        "id": "hugli",
+        "name": "Hugli",
+        "hq": "Hugli",
+        "lat": 401.4,
+        "lng": 503
+      },
+      {
+        "id": "jalpaiguri",
+        "name": "Jalpaiguri",
+        "hq": "Jalpaiguri",
+        "lat": 75.1,
+        "lng": 579.3
+      },
+      {
+        "id": "kochbihar",
+        "name": "Kochbihar",
+        "hq": "Kochbihar",
+        "lat": 115.4,
+        "lng": 594.7
+      },
+      {
+        "id": "kolkata",
+        "name": "Kolkata",
+        "hq": "Kolkata",
+        "lat": 457.6,
+        "lng": 492.2
+      },
+      {
+        "id": "maldah",
+        "name": "Maldah",
+        "hq": "Maldah",
+        "lat": 221.5,
+        "lng": 454.1
+      },
+      {
+        "id": "murshidabad",
+        "name": "Murshidabad",
+        "hq": "Murshidabad",
+        "lat": 305.6,
+        "lng": 536.8
+      },
+      {
+        "id": "nadia",
+        "name": "Nadia",
+        "hq": "Nadia",
+        "lat": 326.2,
+        "lng": 544.9
+      },
+      {
+        "id": "north_24_parganas",
+        "name": "North 24 Parganas",
+        "hq": "North 24 Parganas",
+        "lat": 539.6,
+        "lng": 563.2
+      },
+      {
+        "id": "puruliya",
+        "name": "Puruliya",
+        "hq": "Puruliya",
+        "lat": 364.1,
+        "lng": 240.9
+      },
+      {
+        "id": "south_24_parganas",
+        "name": "South 24 Parganas",
+        "hq": "South 24 Parganas",
+        "lat": 542.6,
+        "lng": 427.7
+      },
+      {
+        "id": "uttar_dinajpur",
+        "name": "Uttar Dinajpur",
+        "hq": "Uttar Dinajpur",
+        "lat": 194.9,
+        "lng": 500.7
+      },
+      {
+        "id": "west_midnapore",
+        "name": "West Midnapore",
+        "hq": "West Midnapore",
+        "lat": 426.1,
+        "lng": 328.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,5614 @@
+[
+  {
+    "id": "index",
+    "title": "World Geography Games Online - Let's play and learn Geography!",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/index.html",
+        "title": "World Geography Games Online - Let's play and learn Geography!"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/index.html",
+        "title": "Juegos geográficos - Vamos a jugar y aprender geografía"
+      },
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/index.html",
+        "title": "Welt-Quiz Geografie - Spielen wir und lernen wir die Welt kennen!"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/index.html",
+        "title": "Jeux de Géographie - Jouons et apprenons le monde"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/index.html",
+        "title": "Topo Wereld - Train je brein met topografie!"
+      },
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/index.html",
+        "title": "World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/index.html",
+        "title": "World Geography Games | Igre svjetske geografije - Igrajmo i učimo o svijetu!"
+      },
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/games/countries/europe_uk-ireland/css/index.html",
+        "title": "World Geography Games Online - Let's play and learn Geography!"
+      }
+    ]
+  },
+  {
+    "id": "america",
+    "title": "América: Mapa para jugar. América del Norte, América del Sur, Estados Unidos - Juegos geográficos",
+    "category": "Water Bodies",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america.html",
+        "title": "América: Mapa para jugar. América del Norte, América del Sur, Estados Unidos - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa",
+    "title": "Europa: Mapa para jugar - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa.html",
+        "title": "Europa: Mapa para jugar - Juegos geográficos"
+      },
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa.html",
+        "title": "Europa | Länder, Hauptstädte und Flaggen Quiz-Spiele"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa.html",
+        "title": "Europa Topo Quizzen - Train je brein met topografie!"
+      }
+    ]
+  },
+  {
+    "id": "afrika",
+    "title": "Afrika | Länder, Hauptstädte und Flaggen Quiz-Spiele",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/afrika.html",
+        "title": "Afrika | Länder, Hauptstädte und Flaggen Quiz-Spiele"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/afrika.html",
+        "title": "Afrika Topo Quizzen - Train je brein met topografie!"
+      }
+    ]
+  },
+  {
+    "id": "amerika",
+    "title": "Amerika | Länder, Hauptstädte und Flaggen Quiz-Spiele",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika.html",
+        "title": "Amerika | Länder, Hauptstädte und Flaggen Quiz-Spiele"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/amerika.html",
+        "title": "Verenigde Staten, Noord- & Zuid-Amerika Topo Quizzen - Train je brein met topografie!"
+      }
+    ]
+  },
+  {
+    "id": "asien",
+    "title": "Asien | Länder, Hauptstädte und Flaggen Quiz-Spiele",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/asien.html",
+        "title": "Asien | Länder, Hauptstädte und Flaggen Quiz-Spiele"
+      }
+    ]
+  },
+  {
+    "id": "ozeanien",
+    "title": "Australien und Ozeanien | Länder, Hauptstädte und Flaggen Quiz-Spiele",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/ozeanien.html",
+        "title": "Australien und Ozeanien | Länder, Hauptstädte und Flaggen Quiz-Spiele"
+      }
+    ]
+  },
+  {
+    "id": "afrique",
+    "title": "Jeux de Géographie: Afrique - Jouons et apprenons le monde",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/afrique.html",
+        "title": "Jeux de Géographie: Afrique - Jouons et apprenons le monde"
+      }
+    ]
+  },
+  {
+    "id": "amerique",
+    "title": "Jeux de Géographie: Amérique du Nord, du Sud, Caraïbes, États-Unis - Jouons et apprenons le monde",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/amerique.html",
+        "title": "Jeux de Géographie: Amérique du Nord, du Sud, Caraïbes, États-Unis - Jouons et apprenons le monde"
+      }
+    ]
+  },
+  {
+    "id": "asie",
+    "title": "Jeux de Géographie: Asie - Jouons et apprenons le monde",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie.html",
+        "title": "Jeux de Géographie: Asie - Jouons et apprenons le monde"
+      }
+    ]
+  },
+  {
+    "id": "oceanie",
+    "title": "Jeux de Géographie: Océanie - Jouons et apprenons le monde",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/oceanie.html",
+        "title": "Jeux de Géographie: Océanie - Jouons et apprenons le monde"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/oceanie.html",
+        "title": "Australië en Oceanië Topo Quizzen - Train je brein met topografie!"
+      }
+    ]
+  },
+  {
+    "id": "azie",
+    "title": "Azië Topo Quizzen - Train je brein met topografie!",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie.html",
+        "title": "Azië Topo Quizzen - Train je brein met topografie!"
+      }
+    ]
+  },
+  {
+    "id": "countries_world",
+    "title": "Countries of the World Map Quiz | World Geography Games",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/countries_world.html",
+        "title": "Countries of the World Map Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/countries_world.html",
+        "title": "Države svijeta | Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/countries_world.html",
+        "title": "Świat: Państwa - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/countries_world.html",
+        "title": "العالم: دول - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "capitals_world",
+    "title": "Capitals of the World Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_world.html",
+        "title": "Capitals of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/capitals_world.html",
+        "title": "Glavni Gradovi Svijeta - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/capitals_world.html",
+        "title": "Świat: Stolice - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/capitals_world.html",
+        "title": "العالم : عواصم - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "guess-the-flag",
+    "title": "All the World Flag Quizzes | World Geography Games",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/guess-the-flag.html",
+        "title": "All the World Flag Quizzes | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "world_continents",
+    "title": "World Continents Map Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_continents.html",
+        "title": "World Continents Map Quiz - World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/monde_continents.html",
+        "title": "Continents Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_continents.html",
+        "title": "Igre – Kontinenti - Testirajte svoje znanje i trenirajte svoj mozak!"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_continents.html",
+        "title": "Świat: Kontynenty - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_oceans",
+    "title": "Oceans Game: World Geography Games",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_oceans.html",
+        "title": "Oceans Game: World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/monde_oceans.html",
+        "title": "Océans Quiz: Jeux de Géographie"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_oceans.html",
+        "title": "Igre – Okeani | Testirajte svoje znanje i trenirajte svoj mozak!"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_oceans.html",
+        "title": "Świat: Oceany - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_latitude_longitude",
+    "title": "Latitude and Longitude Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_latitude_longitude.html",
+        "title": "Latitude and Longitude Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "world_earth",
+    "title": "Layers of the Earth Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_earth.html",
+        "title": "Layers of the Earth Quiz - World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_earth.html",
+        "title": "Igre – Zemlja - Testirajte svoje znanje i trenirajte svoj mozak!"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_earth.html",
+        "title": "Świat: Budowa Ziemi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_atmosphere",
+    "title": "Atmosphere Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_atmosphere.html",
+        "title": "Atmosphere Quiz - World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/monde_atmosphere.html",
+        "title": "Jeux de Géographie: Atmosphère terrestre"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_atmosphere.html",
+        "title": "Świat: Atmosfera - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_water-cycle",
+    "title": "The Water Cycle: World Geography Games",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_water-cycle.html",
+        "title": "The Water Cycle: World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "world_solar-system",
+    "title": "Solar System Labeling Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_solar-system.html",
+        "title": "Solar System Labeling Quiz - World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_solar-system.html",
+        "title": "Solarni sistem - Edukacijski kviz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "world_biomes",
+    "title": "Biomes Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_biomes.html",
+        "title": "Biomes Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "world_climate-change",
+    "title": "Climate Change: World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_climate-change.html",
+        "title": "Climate Change: World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "world_rivers",
+    "title": "Rivers of the World Quiz - World Geography Games",
+    "category": "Rivers",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_rivers.html",
+        "title": "Rivers of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_rivers.html",
+        "title": "Juegos geográficos: Ríos del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_rivers.html",
+        "title": "Jeux de Géographie: Fleuves"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_rivers.html",
+        "title": "Rijeke - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_rivers.html",
+        "title": "Świat: Rzeki - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_archipelagos",
+    "title": "World Archipelagos Map Quiz - World Geography Games",
+    "category": "Islands",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_archipelagos.html",
+        "title": "World Archipelagos Map Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_archipelagos.html",
+        "title": "Juegos geográficos: Archipielagos del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_archipelagos.html",
+        "title": "Jeux de Géographie: Archipels"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_archipelagos.html",
+        "title": "Archipels van de wereld: Topo Wereld Quizzen"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_archipelagos.html",
+        "title": "Arhipelazi - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_archipelagos.html",
+        "title": "Świat: Archipelagi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_seas",
+    "title": "Seas of the World Quiz - World Geography Games",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_seas.html",
+        "title": "Seas of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_seas.html",
+        "title": "Juegos geográficos: Mares del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_seas.html",
+        "title": "Jeux de Géographie: Mers"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_seas.html",
+        "title": "Mora - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_seas.html",
+        "title": "Świat: Morza - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_regions",
+    "title": "Regions of the World Quiz - World Geography Games",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "subdivision-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_regions.html",
+        "title": "Regions of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_regions.html",
+        "title": "Juegos geográficos: Regiones geográficas"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_regions.html",
+        "title": "Jeux de Géographie: Régions"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_regions.html",
+        "title": "Regije - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_regions.html",
+        "title": "Świat: Regiony - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_lakes",
+    "title": "World Lakes Map Quiz - World Geography Games",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_lakes.html",
+        "title": "World Lakes Map Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_lakes.html",
+        "title": "Juegos geográficos: Lagos"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_lakes.html",
+        "title": "Jeux de Géographie: Lacs"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_lakes.html",
+        "title": "Jezera - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_lakes.html",
+        "title": "Świat: Jeziora - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_islands",
+    "title": "Islands of the World Quiz - World Geography Games",
+    "category": "Islands",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_islands.html",
+        "title": "Islands of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_islands.html",
+        "title": "Juegos geográficos: Islas del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_islands.html",
+        "title": "Jeux de Géographie: Îles"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_islands.html",
+        "title": "Otoci - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_islands.html",
+        "title": "Świat: Wyspy - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_straits",
+    "title": "Straits of the World Quiz - World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_straits.html",
+        "title": "Straits of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_straits.html",
+        "title": "Juegos geográficos: Estrechos y canales del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_straits.html",
+        "title": "Jeux de Géographie: Détroits et Canaux"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_straits.html",
+        "title": "Moreuzi - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_straits.html",
+        "title": "Świat: Cieśniny - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_mountain-ranges",
+    "title": "Mountain Ranges of the World Quiz - World Geography Games",
+    "category": "Mountains & Volcanoes",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_mountain-ranges.html",
+        "title": "Mountain Ranges of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_mountain-ranges.html",
+        "title": "Juegos geográficos: Sistemas montañosos"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_mountain-ranges.html",
+        "title": "Jeux de Géographie: Chaînes de Montagnes"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_mountain-ranges.html",
+        "title": "Planinski lanci - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_mountain-ranges.html",
+        "title": "Świat: Pasma Górskie - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_cities",
+    "title": "Find the City: World Cities Quiz - World Geography Games",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_cities.html",
+        "title": "Find the City: World Cities Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_cities.html",
+        "title": "Juegos geográficos: Metrópolis del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_cities.html",
+        "title": "Jeux de Géographie: Métropoles"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_cities.html",
+        "title": "Svjetske metropole - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_cities.html",
+        "title": "Świat: Miast - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_mountains",
+    "title": "Mountains of the World Quiz - World Geography Games",
+    "category": "Mountains & Volcanoes",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_mountains.html",
+        "title": "Mountains of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_mountains.html",
+        "title": "Juegos geográficos: Montañas del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_mountains.html",
+        "title": "Jeux de Géographie: Montagnes"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_mountains.html",
+        "title": "Planine - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_mountains.html",
+        "title": "Świat: Szczyty - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_deserts",
+    "title": "Deserts of the World Quiz - World Geography Games",
+    "category": "Deserts & Landscapes",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_deserts.html",
+        "title": "Deserts of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_deserts.html",
+        "title": "Juegos geográficos: Desiertos"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_deserts.html",
+        "title": "Jeux de Géographie: Déserts"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_deserts.html",
+        "title": "Pustinje - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_deserts.html",
+        "title": "Świat: Pustynie - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "world_volcanoes",
+    "title": "Volcanoes of the World Quiz - World Geography Games",
+    "category": "Mountains & Volcanoes",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/world_volcanoes.html",
+        "title": "Volcanoes of the World Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/world_volcanoes.html",
+        "title": "Juegos geográficos: Volcanes del mundo"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/world_volcanoes.html",
+        "title": "Jeux de Géographie: Volcans"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/world_volcanoes.html",
+        "title": "Vulkani - Edukacijski kviz - World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/world_volcanoes.html",
+        "title": "Świat: Wulkany - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "countries_africa",
+    "title": "Countries of Africa Map Quiz | World Geography Games",
+    "category": "Countries",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/countries_africa.html",
+        "title": "Countries of Africa Map Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/paises_africa.html",
+        "title": "África: Países Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/countries_africa.html",
+        "title": "Države: Afrika - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/countries_africa.html",
+        "title": "Afryka: Państwa - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/countries_africa.html",
+        "title": "أفريقيا : دول - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "capitals_africa",
+    "title": "Capitals of Africa Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "Africa",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_africa.html",
+        "title": "Capitals of Africa Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_africa.html",
+        "title": "África: Capitales Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/capitals_africa.html",
+        "title": "Glavni gradovi Afrike - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/capitals_africa.html",
+        "title": "Afryka: Stolice - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "flags_africa",
+    "title": "Flags of Africa Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "Africa",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_africa.html",
+        "title": "Flags of Africa Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_africa.html",
+        "title": "África: Banderas Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/flags_africa.html",
+        "title": "Zastave Afrike - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/flags_africa.html",
+        "title": "Afryka: Flagi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "africa_algeria",
+    "title": "Provinces of Algeria Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/africa_algeria.html",
+        "title": "Provinces of Algeria Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "africa_congo",
+    "title": "Provinces of the Democratic Republic of the Congo Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/africa_congo.html",
+        "title": "Provinces of the Democratic Republic of the Congo Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/africa_congo.html",
+        "title": "DR Congo: Provincias Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "africa_egypt",
+    "title": "Governorates of Egypt Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/africa_egypt.html",
+        "title": "Governorates of Egypt Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/africa_egypt.html",
+        "title": "Egipat: Guvernorati - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/africa_egypt.html",
+        "title": "Egipt: Muhafazy - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "africa_ethiopia",
+    "title": "Regions of Ethiopia | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/africa_ethiopia.html",
+        "title": "Regions of Ethiopia | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/africa_ethiopia.html",
+        "title": "Etiopía: Regiones Juego - Juegos geográficos"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/africa_ethiopia.html",
+        "title": "Etiopia: Regiony - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "africa_nigeria",
+    "title": "States of Nigeria Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/africa_nigeria.html",
+        "title": "States of Nigeria Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/africa_nigeria.html",
+        "title": "Nigerija: Savezne države - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/africa_nigeria.html",
+        "title": "Nigeria: Stany - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "africa_south_africa",
+    "title": "Provinces of South Africa | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Africa",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/africa_south_africa.html",
+        "title": "Provinces of South Africa | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/africa_south_africa.html",
+        "title": "Sudáfrica: Provincias Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/africa_south_africa.html",
+        "title": "Južnoafrička Republika: Pokrajina - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "countries_america",
+    "title": "America Countries Quiz - World Geography Games",
+    "category": "Countries",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/countries_america.html",
+        "title": "America Countries Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/paises_america.html",
+        "title": "América: Países Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/countries_america.html",
+        "title": "Države Amerika - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/countries_america.html",
+        "title": "Ameryka: Państwa - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/countries_america.html",
+        "title": "أمريكا: دول - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "capitals_america",
+    "title": "Capitals of America Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "Americas",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_america.html",
+        "title": "Capitals of America Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_america.html",
+        "title": "América: Capitales Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/capitals_america.html",
+        "title": "Glavni Gradovi Amerike - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/capitals_america.html",
+        "title": "Ameryka Północna: Stolice - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "flags_america",
+    "title": "Flags of America Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "Americas",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_america.html",
+        "title": "Flags of America Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_america.html",
+        "title": "América: Banderas Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/flags_america.html",
+        "title": "Zastave Amerike - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/flags_america.html",
+        "title": "Ameryka: Flagi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "america_usa",
+    "title": "US States Quiz: learn the 50 states - World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_usa.html",
+        "title": "US States Quiz: learn the 50 states - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "capitals_usa",
+    "title": "Capitals of the US States Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_usa.html",
+        "title": "Capitals of the US States Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "flags_usa",
+    "title": "Flags of USA Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_usa.html",
+        "title": "Flags of USA Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "america_argentina",
+    "title": "Provinces of Argentina | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_argentina.html",
+        "title": "Provinces of Argentina | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_argentina.html",
+        "title": "Argentina: Provincias Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/america_argentina.html",
+        "title": "Argentina: Provincije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/america_argentina.html",
+        "title": "Argentyna: Prowincje - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "america_brazil",
+    "title": "States of Brazil Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_brazil.html",
+        "title": "States of Brazil Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_brazil.html",
+        "title": "Brasil: Estados Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/america_brazil.html",
+        "title": "Brazil: Savezne države - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/america_brazil.html",
+        "title": "Brazylia: Stany - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "americas_canada",
+    "title": "Provinces of Canada Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/americas_canada.html",
+        "title": "Provinces of Canada Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "america_chile",
+    "title": "Regions of Chile | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_chile.html",
+        "title": "Regions of Chile | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_chile.html",
+        "title": "Regiones de Chile - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "america_colombia",
+    "title": "Departments of Colombia Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_colombia.html",
+        "title": "Departments of Colombia Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_colombia.html",
+        "title": "Colombia: Departamentos Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "americas_caribbean",
+    "title": "Caribbean Countries and Territories Quiz | World Geography Games",
+    "category": "Countries",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/americas_caribbean.html",
+        "title": "Caribbean Countries and Territories Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "america_ecuador",
+    "title": "Provinces of Ecuador Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_ecuador.html",
+        "title": "Provinces of Ecuador Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_ecuador.html",
+        "title": "Provincias de Ecuador - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "americas_mexico",
+    "title": "States of Mexico Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/americas_mexico.html",
+        "title": "States of Mexico Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "america_peru",
+    "title": "Regions of Peru Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/america_peru.html",
+        "title": "Regions of Peru Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_peru.html",
+        "title": "Departamentos del Perú - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "countries_asia",
+    "title": "Countries of Asia Map Quiz | World Geography Games",
+    "category": "Countries",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/countries_asia.html",
+        "title": "Countries of Asia Map Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/paises_asia.html",
+        "title": "Asia: Países Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/countries_asia.html",
+        "title": "Države Azija | Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/countries_asia.html",
+        "title": "Azja: Państwa - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/countries_asia.html",
+        "title": "آسيا: دول - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "capitals_asia",
+    "title": "Capitals of Asia Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "Asia",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_asia.html",
+        "title": "Capitals of Asia Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_asia.html",
+        "title": "Asia: Capitales Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/capitals_asia.html",
+        "title": "Glavni gradovi Azije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/capitals_asia.html",
+        "title": "Azja: Stolice - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "flags_asia",
+    "title": "Flags of Asia Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "Asia",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_asia.html",
+        "title": "Flags of Asia Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_asia.html",
+        "title": "Asia: Banderas Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/flags_asia.html",
+        "title": "Zastave Azije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/flags_asia.html",
+        "title": "Azja: Flagi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "asia_china",
+    "title": "Provinces of China Map Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_china.html",
+        "title": "Provinces of China Map Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/asia_china.html",
+        "title": "Provincias de China Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/asia_china.html",
+        "title": "Kina: Administrativne podjele - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/asia_china.html",
+        "title": "China: Jetnostki administracyjne (prowincje) - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "asia_india",
+    "title": "States of India Map Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_india.html",
+        "title": "States of India Map Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/asia_india.html",
+        "title": "India: Estados y territorios Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/asia_india.html",
+        "title": "Indija: Države i teritorije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/asia_india.html",
+        "title": "Indie: Stany i terytoria - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "asia_indonesia",
+    "title": "Provinces of Indonesia Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_indonesia.html",
+        "title": "Provinces of Indonesia Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_israel",
+    "title": "Israel: Districts Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_israel.html",
+        "title": "Israel: Districts Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/asia_israel.html",
+        "title": "Israel: Distritos de Israel Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "asia_japan",
+    "title": "Prefectures of Japan Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_japan.html",
+        "title": "Prefectures of Japan Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/asia_japan.html",
+        "title": "Japón: Prefecturas Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/asia_japan.html",
+        "title": "Japan: Prefecture - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/asia_japan.html",
+        "title": "Japonia: Prefektury - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "asia_pakistan",
+    "title": "Provinces of Pakistan Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_pakistan.html",
+        "title": "Provinces of Pakistan Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_philippines",
+    "title": "Regions of Philippines Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_philippines.html",
+        "title": "Regions of Philippines Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_saudi_arabia",
+    "title": "Saudi Arabia: Emirates Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_saudi_arabia.html",
+        "title": "Saudi Arabia: Emirates Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_south-korea",
+    "title": "South Korea: Provinces Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_south-korea.html",
+        "title": "South Korea: Provinces Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_turkey",
+    "title": "Provinces of Turkey Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_turkey.html",
+        "title": "Provinces of Turkey Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_vietnam",
+    "title": "Provinces of Vietnam Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_vietnam.html",
+        "title": "Provinces of Vietnam Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "asia_united-arab-emirates",
+    "title": "Emirates of the United Arab Emirates Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/asia_united-arab-emirates.html",
+        "title": "Emirates of the United Arab Emirates Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "countries_europe",
+    "title": "Countries of Europe Map Quiz - World Geography Games",
+    "category": "Countries",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/countries_europe.html",
+        "title": "Countries of Europe Map Quiz - World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/pays_europe.html",
+        "title": "Pays de l'Europe Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/countries_europe.html",
+        "title": "Države Evropa - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/countries_europe.html",
+        "title": "Europa: Państwa - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/countries_europe.html",
+        "title": "أوروبا: دول - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "capitals_europe",
+    "title": "Capitals of Europe Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "Europe",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_europe.html",
+        "title": "Capitals of Europe Quiz - World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_europe.html",
+        "title": "Capitales d'Europe Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/capitals_europe.html",
+        "title": "Glavni gradovi Evrope - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/capitals_europe.html",
+        "title": "Europa: Stolice - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "flags_europe",
+    "title": "Flags of Europe Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "Europe",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_europe.html",
+        "title": "Flags of Europe Quiz - World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_europe.html",
+        "title": "Drapeaux d'Europe Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/flags_europe.html",
+        "title": "Zastave Evrope - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/flags_europe.html",
+        "title": "Europa: Flagi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_austria",
+    "title": "States of Austria Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_austria.html",
+        "title": "States of Austria Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_austria.html",
+        "title": "Austrija: Pokrajina - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "europe_belarus",
+    "title": "Regions of Belarus Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_belarus.html",
+        "title": "Regions of Belarus Quiz | World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_belarus.html",
+        "title": "Białoruś: Obwody - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_belgium",
+    "title": "Provinces of Belgium Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_belgium.html",
+        "title": "Provinces of Belgium Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_bosnia",
+    "title": "Bosnia and Herzegovina Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_bosnia.html",
+        "title": "Bosnia and Herzegovina Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_bosnia.html",
+        "title": "Bosna i Hercegovina: Entiteta i kantoni - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "europe_bulgaria",
+    "title": "Provinces of Bulgaria Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_bulgaria.html",
+        "title": "Provinces of Bulgaria Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_croatia",
+    "title": "Counties of Croatia Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_croatia.html",
+        "title": "Counties of Croatia Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_croatia.html",
+        "title": "Hrvatska: Županije - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "europe_cyprus",
+    "title": "Districts of Cyprus Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_cyprus.html",
+        "title": "Districts of Cyprus Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_czech-republic",
+    "title": "Regions of the Czech Republic Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_czech-republic.html",
+        "title": "Regions of the Czech Republic Quiz | World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_czech-republic.html",
+        "title": "Czechy: Kraje - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_denmark",
+    "title": "Islands of Denmark Quiz | World Geography Games",
+    "category": "Islands",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_denmark.html",
+        "title": "Islands of Denmark Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_finland",
+    "title": "Regions of Finland Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_finland.html",
+        "title": "Regions of Finland Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_france",
+    "title": "Regions of France Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_france.html",
+        "title": "Regions of France Quiz | World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_france.html",
+        "title": "Régions de France Quiz | Jeux de Géographie"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_france.html",
+        "title": "Frankusca: Regija - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_france.html",
+        "title": "Francja: Regiony - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_germany",
+    "title": "States of Germany Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_germany.html",
+        "title": "States of Germany Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_germany.html",
+        "title": "Njemačka: Pokrajina - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_germany.html",
+        "title": "Niemcy: Kraje związkowe - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_greece",
+    "title": "Regions of Greece Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_greece.html",
+        "title": "Regions of Greece Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_hungary",
+    "title": "Counties of Hungary Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_hungary.html",
+        "title": "Counties of Hungary Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_hungary.html",
+        "title": "Mađarska: Županije i glavni grad - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_hungary.html",
+        "title": "Węgry: Komitaty - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_ireland",
+    "title": "Traditional Counties of Ireland Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_ireland.html",
+        "title": "Traditional Counties of Ireland Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_italy-regions",
+    "title": "Regions of Italy Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "subdivision-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_italy-regions.html",
+        "title": "Regions of Italy Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_luxembourg",
+    "title": "Cantons of Luxembourg Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_luxembourg.html",
+        "title": "Cantons of Luxembourg Quiz | World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_luxembourg.html",
+        "title": "Cantons du Luxembourg Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_netherlands",
+    "title": "Provinces of the Netherlands Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_netherlands.html",
+        "title": "Provinces of the Netherlands Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_norway",
+    "title": "Counties of Norway Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_norway.html",
+        "title": "Counties of Norway Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_poland",
+    "title": "Voivodeships of Poland Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_poland.html",
+        "title": "Voivodeships of Poland Quiz | World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_poland.html",
+        "title": "Polska: Województwo - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_portugal",
+    "title": "Districts of Portugal Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_portugal.html",
+        "title": "Districts of Portugal Quiz | World Geography Games"
+      },
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_portugal.html",
+        "title": "Districts du Portugal Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_romania",
+    "title": "Counties of Romania Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_romania.html",
+        "title": "Counties of Romania Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_russia",
+    "title": "Russia Map Game: Federal Subjects Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_russia.html",
+        "title": "Russia Map Game: Federal Subjects Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_russia.html",
+        "title": "Rusiji: Federalni subjekti - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_russia.html",
+        "title": "Rosja: Podmioty federalne - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_serbia",
+    "title": "Districts of Serbia Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_serbia.html",
+        "title": "Districts of Serbia Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_serbia.html",
+        "title": "Srbija: Okruzi - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "europe_slovakia",
+    "title": "Regions of Slovakia Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_slovakia.html",
+        "title": "Regions of Slovakia Quiz | World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_slovakia.html",
+        "title": "Słowacja: Kraje - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_spain",
+    "title": "Autonomous communities of Spain Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_spain.html",
+        "title": "Autonomous communities of Spain Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_spain.html",
+        "title": "Španija: Autonomna zajednica - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "europe_sweden",
+    "title": "Counties of Sweden Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_sweden.html",
+        "title": "Counties of Sweden Quiz | World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_sweden.html",
+        "title": "Szwecja: Län - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_switzerland",
+    "title": "Cantons of Switzerland Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_switzerland.html",
+        "title": "Cantons of Switzerland Quiz | World Geography Games"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_switzerland.html",
+        "title": "Kanada: Provincije i teritorije - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "europe_ukraine",
+    "title": "Oblasts of Ukraine Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_ukraine.html",
+        "title": "Oblasts of Ukraine Quiz | World Geography Games"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_ukraine.html",
+        "title": "Ukraina: Obwody - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk",
+    "title": "UK Games | World Geography Games Online",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/europe_uk.html",
+        "title": "UK Games | World Geography Games Online"
+      }
+    ]
+  },
+  {
+    "id": "countries_oceania",
+    "title": "Countries of Australia and Oceania Map Quiz | World Geography Games",
+    "category": "Countries",
+    "region": "Oceania",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/countries_oceania.html",
+        "title": "Countries of Australia and Oceania Map Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/paises_oceania.html",
+        "title": "Oceanía: Países Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/countries_oceania.html",
+        "title": "Države Okeanija | Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/countries_oceania.html",
+        "title": "Australia: Państwa - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/countries_oceania.html",
+        "title": "أوقيانوسيا: دول - ألعاب جغرافيا العالم"
+      }
+    ]
+  },
+  {
+    "id": "capitals_oceania",
+    "title": "Capitals of Australia and Oceania Quiz - World Geography Games",
+    "category": "Capitals",
+    "region": "Oceania",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/capitals_oceania.html",
+        "title": "Capitals of Australia and Oceania Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_oceania.html",
+        "title": "Oceanía: Capitales Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/capitals_oceania.html",
+        "title": "Glavni Gradovi Okeanije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/capitals_oceania.html",
+        "title": "Australia: Stolice - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "flags_oceania",
+    "title": "Flags of Australia and Oceania Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "Oceania",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_oceania.html",
+        "title": "Flags of Australia and Oceania Quiz - World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_oceania.html",
+        "title": "Oceanía: Banderas Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/flags_oceania.html",
+        "title": "Zastave Okeanije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/flags_oceania.html",
+        "title": "Australia: Flagi - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "oceania_australia",
+    "title": "States of Australia Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Oceania",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/oceania_australia.html",
+        "title": "States of Australia Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/oceania_australia.html",
+        "title": "Estados y territorios de Australia - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/oceania_australia.html",
+        "title": "Australija: Države i teritorije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/oceania_australia.html",
+        "title": "Australia: stany y terytoria - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "oceania_new-zealand-games",
+    "title": "New Zealand Games | World Geography Games Online",
+    "category": "Water Bodies",
+    "region": "Oceania",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/oceania_new-zealand-games.html",
+        "title": "New Zealand Games | World Geography Games Online"
+      }
+    ]
+  },
+  {
+    "id": "oceania_hawaii",
+    "title": "Islands of Hawaii Quiz | World Geography Games",
+    "category": "Water Bodies",
+    "region": "Oceania",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/oceania_hawaii.html",
+        "title": "Islands of Hawaii Quiz | World Geography Games"
+      },
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/oceania_hawaii.html",
+        "title": "Archipiélago de Hawái - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/oceania_hawaii.html",
+        "title": "Italija: Regija - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/oceania_hawaii.html",
+        "title": "Hawaje: Wyspy - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "countries_mundo",
+    "title": "Mundo: Países Juego - Juegos geográficos",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/paises_mundo.html",
+        "title": "Mundo: Países Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "capitals_mundo",
+    "title": "Mundo: Capitales Juego - Juegos geográficos",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_mundo.html",
+        "title": "Mundo: Capitales Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "adivina-la-bandera",
+    "title": "Adivina la bandera - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/adivina-la-bandera.html",
+        "title": "Adivina la bandera - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "world_continentes",
+    "title": "Continentes - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/mundo_continentes.html",
+        "title": "Continentes - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "world_tierra",
+    "title": "Tierra - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/mundo_tierra.html",
+        "title": "Tierra - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "world_atmosfera",
+    "title": "Juegos geográficos: Atmósfera de la Tierra",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/mundo_atmosfera.html",
+        "title": "Juegos geográficos: Atmósfera de la Tierra"
+      }
+    ]
+  },
+  {
+    "id": "world_oceanos",
+    "title": "Oceanos - Juegos geográficos",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/mundo_oceanos.html",
+        "title": "Oceanos - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "estados_unidos",
+    "title": "Estados Unidos: Estados Juego - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/estados_unidos.html",
+        "title": "Estados Unidos: Estados Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "capitals_estados-unidos",
+    "title": "Estados Unidos: Capitales Juego - Juegos geográficos",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_estados-unidos.html",
+        "title": "Estados Unidos: Capitales Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "flags_estados-unidos",
+    "title": "Estados Unidos: Banderas Juego - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_estados-unidos.html",
+        "title": "Estados Unidos: Banderas Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "america_canada",
+    "title": "Provincias de Canadá: Juegos de provincias y territorios - Juegos geográficos",
+    "category": "Water Bodies",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_canada.html",
+        "title": "Provincias de Canadá: Juegos de provincias y territorios - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/america_canada.html",
+        "title": "Kanada: Provincije i teritorije - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/america_canada.html",
+        "title": "Kanada: Prowincje i terytoria - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "america_caribe",
+    "title": "El Caribe: Países y Dependencias Juego - Juegos geográficos",
+    "category": "Countries",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_caribe.html",
+        "title": "El Caribe: Países y Dependencias Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "america_mexico",
+    "title": "México: Estados Juego - Juegos geográficos",
+    "category": "Water Bodies",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/america_mexico.html",
+        "title": "México: Estados Juego - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/america_mexico.html",
+        "title": "Savezne Države Meksika - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/america_mexico.html",
+        "title": "Meksyk: Stany - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "asia_filipinas",
+    "title": "Filipinas: Regiones de Filipinas Juego - Juegos geográficos",
+    "category": "Subdivisions",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/asia_filipinas.html",
+        "title": "Filipinas: Regiones de Filipinas Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "asia_turquia",
+    "title": "Turquía: Provincias de Turquía Juego - Juegos geográficos",
+    "category": "General Geography",
+    "region": "Asia",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/asia_turquia.html",
+        "title": "Turquía: Provincias de Turquía Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "countries_europa",
+    "title": "Europa: Países Juego - Juegos geográficos",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/paises_europa.html",
+        "title": "Europa: Países Juego - Juegos geográficos"
+      },
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/lander_europa.html",
+        "title": "Länder Europa Quiz - Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/landen_europa.html",
+        "title": "Landen van Europa - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "capitals_europa",
+    "title": "Europa: Capitales Juego - Juegos geográficos",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/capitales_europa.html",
+        "title": "Europa: Capitales Juego - Juegos geográficos"
+      },
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_europa.html",
+        "title": "Europa Haupstädte Quiz: Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/hoofdsteden_europa.html",
+        "title": "Hoofdsteden van Europa - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_europa",
+    "title": "Europa: Banderas Juego - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_europa.html",
+        "title": "Europa: Banderas Juego - Juegos geográficos"
+      },
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_europa.html",
+        "title": "Europa Flaggen Quiz: Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_europa.html",
+        "title": "Vlaggen van Europa - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_alemania",
+    "title": "Alemania: Estados federados - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_alemania.html",
+        "title": "Alemania: Estados federados - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_belgica",
+    "title": "Bélgica: Provincias - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_belgica.html",
+        "title": "Bélgica: Provincias - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_espana",
+    "title": "España: Juego comunidades autónomas - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_espana.html",
+        "title": "España: Juego comunidades autónomas - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_francia",
+    "title": "Regiones de Francia - Juegos geográficos",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_francia.html",
+        "title": "Regiones de Francia - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_italia",
+    "title": "Italia: Regiones - Juegos geográficos",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_italia.html",
+        "title": "Italia: Regiones - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_portugal",
+    "title": "Portugal: Distritos - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_portugal.html",
+        "title": "Portugal: Distritos - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_rusia",
+    "title": "Rusia: Sujetos federales - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_rusia.html",
+        "title": "Rusia: Sujetos federales - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_suiza",
+    "title": "Suiza: Cantones - Juegos geográficos",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_suiza.html",
+        "title": "Suiza: Cantones - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "europa_reino-unido-irlanda",
+    "title": "Reino Unido & Irlanda - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/europa_reino-unido-irlanda.html",
+        "title": "Reino Unido & Irlanda - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "oceania_new_zealand",
+    "title": "Reino de Nueva Zelanda - Juegos geográficos",
+    "category": "Water Bodies",
+    "region": "Oceania",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/oceania_new_zealand.html",
+        "title": "Reino de Nueva Zelanda - Juegos geográficos"
+      },
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/oceania_new_zealand.html",
+        "title": "Novi Zeland: Države i teritorije - Igre svjetske geografije"
+      }
+    ]
+  },
+  {
+    "id": "countries_welt",
+    "title": "Länder der Welt Quiz - Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/lander_welt.html",
+        "title": "Länder der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_welt",
+    "title": "Hauptstädte der Welt Quiz - Welt-Quiz Geografie",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_welt.html",
+        "title": "Hauptstädte der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "world_flaggen_erraten",
+    "title": "Welt-Quiz Geografie | Flagge erraten: Länder der Welt und Gebiete",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/welt_flaggen_erraten.html",
+        "title": "Welt-Quiz Geografie | Flagge erraten: Länder der Welt und Gebiete"
+      }
+    ]
+  },
+  {
+    "id": "world_kontinente",
+    "title": "Kontinente Quiz: Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/welt_kontinente.html",
+        "title": "Kontinente Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "world_erde",
+    "title": "Aufbau der Erde Quiz: Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/welt_erde.html",
+        "title": "Aufbau der Erde Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "world_ozeane",
+    "title": "Ozeane Quiz: Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/welt_ozeane.html",
+        "title": "Ozeane Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "world_atmosphare",
+    "title": "Atmosphäre Quiz: Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/welt_atmosphare.html",
+        "title": "Atmosphäre Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "meere",
+    "title": "Meere der Welt Quiz: Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/meere.html",
+        "title": "Meere der Welt Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "seen",
+    "title": "Seen der Welt Quiz: Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/seen.html",
+        "title": "Seen der Welt Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "flusse",
+    "title": "Flüsse der Welt Quiz: Welt-Quiz Geografie",
+    "category": "Rivers",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flusse.html",
+        "title": "Flüsse der Welt Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "inseln",
+    "title": "Inseln der Welt Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/inseln.html",
+        "title": "Inseln der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "regionen",
+    "title": "Regionen der Welt Quiz: Welt-Quiz Geografie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "subdivision-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/regionen.html",
+        "title": "Regionen der Welt Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "meerengen",
+    "title": "Meerengen und Kanäle der Welt Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/meerengen.html",
+        "title": "Meerengen und Kanäle der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "metropolen",
+    "title": "Metropolen der Welt Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/metropolen.html",
+        "title": "Metropolen der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "gebirgsketten",
+    "title": "Gebirge der Welt Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/gebirgsketten.html",
+        "title": "Gebirge der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "gebirge",
+    "title": "Berge Quiz: Welt-Quiz Geografie",
+    "category": "Mountains & Volcanoes",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/gebirge.html",
+        "title": "Berge Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "vulkane",
+    "title": "Vulkane der Welt Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/vulkane.html",
+        "title": "Vulkane der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "wusten",
+    "title": "Wüsten der Welt Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/wusten.html",
+        "title": "Wüsten der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "countries_afrika",
+    "title": "Länder Afrika Quiz | Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/lander_afrika.html",
+        "title": "Länder Afrika Quiz | Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/landen_afrika.html",
+        "title": "Landen van Afrika (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "capitals_afrika",
+    "title": "Afrika Haupstädte Quiz: Welt-Quiz Geografie",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_afrika.html",
+        "title": "Afrika Haupstädte Quiz: Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/hoofdsteden_afrika.html",
+        "title": "Hoofdsteden van Afrika - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_afrika",
+    "title": "Afrika Flaggen Quiz: Welt-Quiz Geografie",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_afrika.html",
+        "title": "Afrika Flaggen Quiz: Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_afrika.html",
+        "title": "Vlaggen van Afrika - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "afrika_athiopien",
+    "title": "Äthiopien: Regionen Quiz - Welt-Quiz Geografie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/afrika_athiopien.html",
+        "title": "Äthiopien: Regionen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "afrika_kongo",
+    "title": "Demokratischen Republik Kongo: Provinzen Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/afrika_kongo.html",
+        "title": "Demokratischen Republik Kongo: Provinzen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "afrika_sudafrika",
+    "title": "Súdafrika: Provinzen Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/afrika_sudafrika.html",
+        "title": "Súdafrika: Provinzen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "countries_amerika",
+    "title": "Länder Amerika Quiz - Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/lander_amerika.html",
+        "title": "Länder Amerika Quiz - Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/landen_amerika.html",
+        "title": "Landen van Noord- en Zuid-Amerika - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "capitals_amerika",
+    "title": "Amerika Haupstädte Quiz: Welt-Quiz Geografie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_amerika.html",
+        "title": "Amerika Haupstädte Quiz: Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/hoofdsteden_amerika.html",
+        "title": "Hoofdsteden van Amerika - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_amerika",
+    "title": "Amerika Flaggen Quiz: Welt-Quiz Geografie",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_amerika.html",
+        "title": "Amerika Flaggen Quiz: Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_amerika.html",
+        "title": "Vlaggen van Amerika - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "us_bundesstaaten",
+    "title": "USA Bundesstaaten Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/us_bundesstaaten.html",
+        "title": "USA Bundesstaaten Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_us_bundesstaaten",
+    "title": "Haupstädte US Bundesstaaten - Welt-Quiz Geografie",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_us_bundesstaaten.html",
+        "title": "Haupstädte US Bundesstaaten - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "flags_us-states",
+    "title": "Flags of USA Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "Americas",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_us-states.html",
+        "title": "Flags of USA Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "amerika_argentinien",
+    "title": "Argentinien: Provinzen Quiz - Welt-Quiz Geografie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika_argentinien.html",
+        "title": "Argentinien: Provinzen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "amerika_brasilien",
+    "title": "Brasilien: Bundesstaaten Quiz - Welt-Quiz Geografie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika_brasilien.html",
+        "title": "Brasilien: Bundesstaaten Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "amerika_chile",
+    "title": "Chile: Regionen Quiz - Welt-Quiz Geografie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika_chile.html",
+        "title": "Chile: Regionen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "amerika_kanada",
+    "title": "Kanada: Provinzen und Territorien Quiz - Welt-Quiz Geografie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika_kanada.html",
+        "title": "Kanada: Provinzen und Territorien Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "amerika_karibik",
+    "title": "Die Karabik: Staaten und Territorien Quiz - Welt-Quiz Geografie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika_karibik.html",
+        "title": "Die Karabik: Staaten und Territorien Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "amerika_mexiko",
+    "title": "Mexiko Staaten Quiz - Welt-Quiz Geografie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/amerika_mexiko.html",
+        "title": "Mexiko Staaten Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "countries_asien",
+    "title": "Länder Asien Quiz | Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/lander_asien.html",
+        "title": "Länder Asien Quiz | Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_asien",
+    "title": "Asien Haupstädte Quiz: Welt-Quiz Geografie",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_asien.html",
+        "title": "Asien Haupstädte Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "flags_asien",
+    "title": "Asien Flaggen Quiz: Welt-Quiz Geografie",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_asien.html",
+        "title": "Asien Flaggen Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "asien_china",
+    "title": "China: Provinzen Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/asien_china.html",
+        "title": "China: Provinzen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "asien_indien",
+    "title": "Indien: Bundesstaaten Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/asien_indien.html",
+        "title": "Indien: Bundesstaaten Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "asien_japan",
+    "title": "Japan: Präfekturen Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/asien_japan.html",
+        "title": "Japan: Präfekturen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_belgien",
+    "title": "Belgien: Provinzen Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_belgien.html",
+        "title": "Belgien: Provinzen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_danemark",
+    "title": "Dänemark: Inseln Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_danemark.html",
+        "title": "Dänemark: Inseln Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_deutschland",
+    "title": "Deutschland: Bundesländer Quiz - Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_deutschland.html",
+        "title": "Deutschland: Bundesländer Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_frankreich",
+    "title": "Frankreich: Regionen Quiz - Welt-Quiz Geografie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_frankreich.html",
+        "title": "Frankreich: Regionen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_italien",
+    "title": "Italien: Regionen Quiz - Welt-Quiz Geografie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_italien.html",
+        "title": "Italien: Regionen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_luxemburg",
+    "title": "Kanada: Provinzen und Territorien Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_luxemburg.html",
+        "title": "Kanada: Provinzen und Territorien Quiz - Welt-Quiz Geografie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_luxemburg.html",
+        "title": "Kantons van Luxemburg - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_niederlande",
+    "title": "Niederlande: Provinzen Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_niederlande.html",
+        "title": "Niederlande: Provinzen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_osterreich",
+    "title": "Österreich: Bundesländer Quiz - Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_osterreich.html",
+        "title": "Österreich: Bundesländer Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_polen",
+    "title": "Polen: Woiwodschaften Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_polen.html",
+        "title": "Polen: Woiwodschaften Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_rumanien",
+    "title": "Rumänien: Kreise Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_rumanien.html",
+        "title": "Rumänien: Kreise Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_russland",
+    "title": "Russland: Föderationssubjekte Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_russland.html",
+        "title": "Russland: Föderationssubjekte Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_schweden",
+    "title": "Schweden: Provinzen / Län Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_schweden.html",
+        "title": "Schweden: Provinzen / Län Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_schweiz",
+    "title": "Schweizer Kantone Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_schweiz.html",
+        "title": "Schweizer Kantone Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_slowakei",
+    "title": "Slowakei: Kraje Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_slowakei.html",
+        "title": "Slowakei: Kraje Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_spanien",
+    "title": "Spanien: Autonome Gemeinschaften Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_spanien.html",
+        "title": "Spanien: Autonome Gemeinschaften Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_tschechien",
+    "title": "Tschechien: Regionen Quiz - Welt-Quiz Geografie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_tschechien.html",
+        "title": "Tschechien: Regionen Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_uk_irland",
+    "title": "Vereinigtes Königreich und Irland Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_uk_irland.html",
+        "title": "Vereinigtes Königreich und Irland Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "europa_ungarn",
+    "title": "Ungarn: Komitate Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/europa_ungarn.html",
+        "title": "Ungarn: Komitate Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "countries_ozeanien",
+    "title": "Länder Australien und Ozeanien Quiz | Welt-Quiz Geografie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/lander_ozeanien.html",
+        "title": "Länder Australien und Ozeanien Quiz | Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_ozeanien",
+    "title": "Ozeanien Haupstädte Quiz: Welt-Quiz Geografie",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/hauptstadte_ozeanien.html",
+        "title": "Ozeanien Haupstädte Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "flags_ozeanien",
+    "title": "Australien und Ozeanien Flaggen Quiz: Welt-Quiz Geografie",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_ozeanien.html",
+        "title": "Australien und Ozeanien Flaggen Quiz: Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "ozeanien_australien",
+    "title": "Australien: Bundesstaaten, Territorien und Außengebiete Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/ozeanien_australien.html",
+        "title": "Australien: Bundesstaaten, Territorien und Außengebiete Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "ozeanien_neuseeland",
+    "title": "Das Neuseelandisches Hoheitsgebiet Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/ozeanien_neuseeland.html",
+        "title": "Das Neuseelandisches Hoheitsgebiet Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "ozeanien_hawaii",
+    "title": "Hawaii-Inseln Quiz - Welt-Quiz Geografie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/ozeanien_hawaii.html",
+        "title": "Hawaii-Inseln Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "countries_monde",
+    "title": "Pays du monde Quiz - Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/pays_monde.html",
+        "title": "Pays du monde Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_monde",
+    "title": "Capitales du Monde Quiz - Jeux de Géographie",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_monde.html",
+        "title": "Capitales du Monde Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "devinez-les-drapeaux",
+    "title": "Jeux de Géographie: Devinez les drapeaux - Jouons et apprenons le monde",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/devinez-les-drapeaux.html",
+        "title": "Jeux de Géographie: Devinez les drapeaux - Jouons et apprenons le monde"
+      }
+    ]
+  },
+  {
+    "id": "world_terre",
+    "title": "Structures de la Terre Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/monde_terre.html",
+        "title": "Structures de la Terre Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "countries_afrique",
+    "title": "Pays d'Afrique Quiz | Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/pays_afrique.html",
+        "title": "Pays d'Afrique Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_afrique",
+    "title": "Capitales d'Afrique Quiz - Jeux de Géographie",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_afrique.html",
+        "title": "Capitales d'Afrique Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "flags_afrique",
+    "title": "Drapeaux d'Afrique Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_afrique.html",
+        "title": "Drapeaux d'Afrique Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "afrique_afrique_du_sud",
+    "title": "Provinces de l' Afrique du Sud Quiz - Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/afrique_afrique_du_sud.html",
+        "title": "Provinces de l' Afrique du Sud Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "afrique_algerie",
+    "title": "Wilayas d'Algérie Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/afrique_algerie.html",
+        "title": "Wilayas d'Algérie Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "afrique_congo",
+    "title": "Provinces du Congo Quiz - Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/afrique_congo.html",
+        "title": "Provinces du Congo Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "afrique_egypte",
+    "title": "Gouvernorats de l'Égypte Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/afrique_egypte.html",
+        "title": "Gouvernorats de l'Égypte Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "afrique_ethiopie",
+    "title": "Régions et villes-régions de l'Éthiopie Quiz - Jeux de Géographie",
+    "category": "Cities",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/afrique_ethiopie.html",
+        "title": "Régions et villes-régions de l'Éthiopie Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "countries_amerique",
+    "title": "Pays d'Amérique Quiz - Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/pays_amerique.html",
+        "title": "Pays d'Amérique Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_amerique",
+    "title": "Capitales d'Amérique Quiz - Jeux de Géographie",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_amerique.html",
+        "title": "Capitales d'Amérique Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "flags_amerique",
+    "title": "Drapeaux d'Amérique Quiz - Jeux de Géographie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_amerique.html",
+        "title": "Drapeaux d'Amérique Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "etats-des-etats-unis",
+    "title": "États des États-Unis Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/etats-des-etats-unis.html",
+        "title": "États des États-Unis Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_etats-unis",
+    "title": "Capitales des États-Unis Quiz - Jeux de Géographie",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_etats-unis.html",
+        "title": "Capitales des États-Unis Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "flags_etats-unis",
+    "title": "Drapeaux des États-Unis Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_etats-unis.html",
+        "title": "Drapeaux des États-Unis Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "amerique_canada",
+    "title": "Provinces et territoires du Canada Quiz - Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/amerique_canada.html",
+        "title": "Provinces et territoires du Canada Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "amerique_caraibes",
+    "title": "Les Caraïbes: Pays et territoires Quiz - Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/amerique_caraibes.html",
+        "title": "Les Caraïbes: Pays et territoires Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "amerique_mexique",
+    "title": "États du Mexique Quiz - Jeux de Géographie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/amerique_mexique.html",
+        "title": "États du Mexique Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "countries_asie",
+    "title": "Pays d'Asie Quiz | Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/pays_asie.html",
+        "title": "Pays d'Asie Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "capitals_asie",
+    "title": "Capitales d'Asie Quiz - Jeux de Géographie",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_asie.html",
+        "title": "Capitales d'Asie Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "flags_asie",
+    "title": "Drapeaux d'Asie Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_asie.html",
+        "title": "Drapeaux d'Asie Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "asie_chine",
+    "title": "Chine: Provinces Quiz - Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie_chine.html",
+        "title": "Chine: Provinces Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "asie_inde",
+    "title": "Inde: États Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie_inde.html",
+        "title": "Inde: États Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "asie_israel",
+    "title": "Israël: Districts Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie_israel.html",
+        "title": "Israël: Districts Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "asie_japon",
+    "title": "Japon: Préfectures Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie_japon.html",
+        "title": "Japon: Préfectures Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "asie_turquie",
+    "title": "Turquie: Provinces Quiz - Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie_turquie.html",
+        "title": "Turquie: Provinces Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "asie_vietnam",
+    "title": "Viêt Nam: Provinces Quiz - Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/asie_vietnam.html",
+        "title": "Viêt Nam: Provinces Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_allemagne",
+    "title": "États fédérés allemands Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_allemagne.html",
+        "title": "États fédérés allemands Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_autriche",
+    "title": "États d'Autriche Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_autriche.html",
+        "title": "États d'Autriche Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_belgique",
+    "title": "Provinces de Belgique Quiz | Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_belgique.html",
+        "title": "Provinces de Belgique Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_espagne",
+    "title": "Communautés autonomes d'Espagne Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_espagne.html",
+        "title": "Communautés autonomes d'Espagne Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_irlande",
+    "title": "Irlande: Comtés traditionnels Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_irlande.html",
+        "title": "Irlande: Comtés traditionnels Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_italie",
+    "title": "Régions d'Italie Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_italie.html",
+        "title": "Régions d'Italie Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_roumanie",
+    "title": "Roumanie: Départements (Judete) Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_roumanie.html",
+        "title": "Roumanie: Départements (Judete) Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_russie",
+    "title": "Russie: Sujets de la fédération Quiz - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_russie.html",
+        "title": "Russie: Sujets de la fédération Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_royaume-uni_irlande",
+    "title": "Royaume Uni & Irlande - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_royaume-uni_irlande.html",
+        "title": "Royaume Uni & Irlande - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_pays-bas",
+    "title": "Provinces des Pays Bas Quiz | Jeux de Géographie",
+    "category": "Countries",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_pays-bas.html",
+        "title": "Provinces des Pays Bas Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_pologne",
+    "title": "Voïvodies de Pologne Quiz | Jeux de Géographie",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_pologne.html",
+        "title": "Voïvodies de Pologne Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "europe_suisse",
+    "title": "Cantons de la Suisse Quiz | Jeux de Géographie",
+    "category": "Subdivisions",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/europe_suisse.html",
+        "title": "Cantons de la Suisse Quiz | Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "countries_oceanie",
+    "title": "Pays d'Océanie Quiz | Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/pays_oceanie.html",
+        "title": "Pays d'Océanie Quiz | Jeux de Géographie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/landen_oceanie.html",
+        "title": "Landen van Australië en Oceanië (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "capitals_oceanie",
+    "title": "Capitales d'Océanie Quiz - Jeux de Géographie",
+    "category": "Capitals",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/capitales_oceanie.html",
+        "title": "Capitales d'Océanie Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/hoofdsteden_oceanie.html",
+        "title": "Hoofdsteden van Australië en Oceanië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_oceanie",
+    "title": "Drapeaux d'Océanie Quiz - Jeux de Géographie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_oceanie.html",
+        "title": "Drapeaux d'Océanie Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_oceanie.html",
+        "title": "Vlaggen van Australië en Oceanië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "oceanie_australie",
+    "title": "États et territoires de l'Australie Quiz - Jeux de Géographie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/oceanie_australie.html",
+        "title": "États et territoires de l'Australie Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/oceanie_australie.html",
+        "title": "Australië: Staten en territoria - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "oceanie_nouvelle_zelande",
+    "title": "Royaume de Nouvelle-Zélande Quiz - Jeux de Géographie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/oceanie_nouvelle_zelande.html",
+        "title": "Royaume de Nouvelle-Zélande Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "oceanie_hawai",
+    "title": "Îles d'Hawaï Quiz - Jeux de Géographie",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/oceanie_hawai.html",
+        "title": "Îles d'Hawaï Quiz - Jeux de Géographie"
+      },
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/oceanie_hawai.html",
+        "title": "Eilanden van Hawaï - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "countries_wereld",
+    "title": "Landen van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/landen_wereld.html",
+        "title": "Landen van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "capitals_wereld",
+    "title": "Hoofdsteden van de Wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/hoofdsteden_wereld.html",
+        "title": "Hoofdsteden van de Wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "vlaggen-van-de-wereld",
+    "title": "Wereld Topo Quizzen - Vlaggen van de wereld",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen-van-de-wereld.html",
+        "title": "Wereld Topo Quizzen - Vlaggen van de wereld"
+      }
+    ]
+  },
+  {
+    "id": "world_werelddelen",
+    "title": "Werelddelen oefenen: Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_werelddelen.html",
+        "title": "Werelddelen oefenen: Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_aarde",
+    "title": "De opbouw van de aarde in lagen: Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_aarde.html",
+        "title": "De opbouw van de aarde in lagen: Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_oceanen",
+    "title": "Oceanen oefenen: Topo Wereld Quizzen",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_oceanen.html",
+        "title": "Oceanen oefenen: Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_atmosfeer",
+    "title": "Lagen van de atmosfeer - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_atmosfeer.html",
+        "title": "Lagen van de atmosfeer - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_zeeen",
+    "title": "Zeeën van de wereld Quiz - Topo Wereld Quizzen",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_zeeen.html",
+        "title": "Zeeën van de wereld Quiz - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_rivieren",
+    "title": "Rivieren van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_rivieren.html",
+        "title": "Rivieren van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_regios",
+    "title": "Regio's van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_regios.html",
+        "title": "Regio's van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_eilanden",
+    "title": "Eilanden van de wereld - Topo Wereld Quizzen",
+    "category": "Islands",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_eilanden.html",
+        "title": "Eilanden van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_meren",
+    "title": "Grote meren van de wereld: Topo Wereld Quizzen",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_meren.html",
+        "title": "Grote meren van de wereld: Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_zeestraten",
+    "title": "Zeestraten van de wereld - Topo Wereld Quizzen",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_zeestraten.html",
+        "title": "Zeestraten van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_steden",
+    "title": "Metropolen van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_steden.html",
+        "title": "Metropolen van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_gebergten",
+    "title": "Gebergten van de wereld Quiz - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_gebergten.html",
+        "title": "Gebergten van de wereld Quiz - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_bergen",
+    "title": "Mountains of the World Quiz - Topo Wereld Quizzen",
+    "category": "Mountains & Volcanoes",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_bergen.html",
+        "title": "Mountains of the World Quiz - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_woestijnen",
+    "title": "Woestijnen van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_woestijnen.html",
+        "title": "Woestijnen van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "world_vulkanen",
+    "title": "Vulkanen van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/wereld_vulkanen.html",
+        "title": "Vulkanen van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "afrika_egypte",
+    "title": "Gouvernementen van Egypte - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/afrika_egypte.html",
+        "title": "Gouvernementen van Egypte - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "afrika_ethiopie",
+    "title": "Regio's van Ethiopië - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/afrika_ethiopie.html",
+        "title": "Regio's van Ethiopië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "afrika_zuid-afrika",
+    "title": "Provincies van Zuid-Afrika - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/afrika_zuid-afrika.html",
+        "title": "Provincies van Zuid-Afrika - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "amerika_argentinie",
+    "title": "Provincies van Argentinië (Quiz) | Topo Wereld",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/amerika_argentinie.html",
+        "title": "Provincies van Argentinië (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "amerika_brazilie",
+    "title": "Staten van Brazilië (Quiz) | Topo Wereld",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/amerika_brazilie.html",
+        "title": "Staten van Brazilië (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "amerika_canada",
+    "title": "Provincies van Canada (Quiz) | Topo Wereld",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/amerika_canada.html",
+        "title": "Provincies van Canada (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "amerika_caraibisch_gebied",
+    "title": "Caraïbisch gebied: landen en territoria (Quiz) | Topo Wereld",
+    "category": "Water Bodies",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/amerika_caraibisch_gebied.html",
+        "title": "Caraïbisch gebied: landen en territoria (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "amerika_mexico",
+    "title": "Staten van Mexico (Quiz) | Topo Wereld",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/amerika_mexico.html",
+        "title": "Staten van Mexico (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "vs_staten",
+    "title": "USA Staten Quiz: leer de 50 staten van de VS - Topo Wereld Quizzen",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "subdivision-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vs_staten.html",
+        "title": "USA Staten Quiz: leer de 50 staten van de VS - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "countries_azie",
+    "title": "Landen van Azië (Quiz) | Topo Wereld",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/landen_azie.html",
+        "title": "Landen van Azië (Quiz) | Topo Wereld"
+      }
+    ]
+  },
+  {
+    "id": "capitals_azie",
+    "title": "Hoofdsteden van Azië - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "capital-quiz",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/hoofdsteden_azie.html",
+        "title": "Hoofdsteden van Azië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_azie",
+    "title": "Vlaggen van Azië - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_azie.html",
+        "title": "Vlaggen van Azië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "azie_china",
+    "title": "Provincies van China - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie_china.html",
+        "title": "Provincies van China - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "azie_india",
+    "title": "Deelstaten van India - Topo Wereld Quizzen",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie_india.html",
+        "title": "Deelstaten van India - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "azie_indonesie",
+    "title": "Provincies van Indonesië - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie_indonesie.html",
+        "title": "Provincies van Indonesië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "azie_israel",
+    "title": "Districten van Israël - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie_israel.html",
+        "title": "Districten van Israël - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "azie_japan",
+    "title": "Prefecturen van Japan - Topo Wereld Quizzen",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie_japan.html",
+        "title": "Prefecturen van Japan - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "azie_turkije",
+    "title": "Provincies van Turkije - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/azie_turkije.html",
+        "title": "Provincies van Turkije - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_belgie",
+    "title": "Provincies van België - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_belgie.html",
+        "title": "Provincies van België - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_duitsland",
+    "title": "Deelstaten van Duitsland - Topo Wereld Quizzen",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_duitsland.html",
+        "title": "Deelstaten van Duitsland - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_frankrijk",
+    "title": "Regio's van Frankrijk - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_frankrijk.html",
+        "title": "Regio's van Frankrijk - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_italie",
+    "title": "Regio's van Italië - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_italie.html",
+        "title": "Regio's van Italië - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_oostenrijk",
+    "title": "Deelstaten van Oostenrijk - Topo Wereld Quizzen",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_oostenrijk.html",
+        "title": "Deelstaten van Oostenrijk - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_nederland",
+    "title": "Provincies van Nederland - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_nederland.html",
+        "title": "Provincies van Nederland - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_spanje",
+    "title": "Regio's van Spanje - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_spanje.html",
+        "title": "Regio's van Spanje - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "europa_verenigd-koninkrijk_ierland",
+    "title": "Verenigd Koninkrijk & Ierland: Landen en Hoofdsteden Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/europa_verenigd-koninkrijk_ierland.html",
+        "title": "Verenigd Koninkrijk & Ierland: Landen en Hoofdsteden Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "oceanie_nieuw_zeeland",
+    "title": "Nieuw-Zeeland: Staten en territoria - Topo Wereld Quizzen",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/oceanie_nieuw_zeeland.html",
+        "title": "Nieuw-Zeeland: Staten en territoria - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_world",
+    "title": "Zastave svijeta - Igre svjetske geografije",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/flags_world.html",
+        "title": "Zastave svijeta - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/flags_world.html",
+        "title": "Świat: Flagi - Gry Geograficzne"
+      },
+      {
+        "language": "ar",
+        "url": "https://world-geography-games.com/ar/flags_world.html",
+        "title": "العالم : أعلام - ألعاب جغرافيا العالم"
+      },
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_world.html",
+        "title": "Flags of the World Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "atmosphere",
+    "title": "World Geography Games Online - Let's play and learn Geography!",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/atmosphere.html",
+        "title": "World Geography Games Online - Let's play and learn Geography!"
+      }
+    ]
+  },
+  {
+    "id": "us_states",
+    "title": "Američke Savezne Države - Igre svjetske geografije",
+    "category": "Subdivisions",
+    "region": "World",
+    "mechanic": "subdivision-location",
+    "variants": [
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/us_states.html",
+        "title": "Američke Savezne Države - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/us_states.html",
+        "title": "Stany Zjednoczone - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "america_caribbean",
+    "title": "The Caribbean: Countries and Territories",
+    "category": "Countries",
+    "region": "Americas",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/america_caribbean.html",
+        "title": "The Caribbean: Countries and Territories"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/america_caribbean.html",
+        "title": "Karaiby: Stany y terytoria - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_italy",
+    "title": "Italija: Regija - Igre svjetske geografije",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_italy.html",
+        "title": "Italija: Regija - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_italy.html",
+        "title": "Włochy: Regiony - Gry Geograficzne"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk_ireland",
+    "title": "UK & Irska - Igre svjetske geografije",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "ba",
+        "url": "https://world-geography-games.com/ba/europe_uk_ireland.html",
+        "title": "UK & Irska - Igre svjetske geografije"
+      },
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/europe_uk_ireland.html",
+        "title": "Wielka Brytania i Irlandia - Gry Geograficzne"
+      },
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_uk_ireland.html",
+        "title": "UK & Ireland: Countries and Capitals Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "oceania_new-zealand",
+    "title": "Królestwo Nowej Zelandii - Gry Geograficzne",
+    "category": "Water Bodies",
+    "region": "Oceania",
+    "mechanic": "feature-identification",
+    "variants": [
+      {
+        "language": "pl",
+        "url": "https://world-geography-games.com/pl/oceania_new-zealand.html",
+        "title": "Królestwo Nowej Zelandii - Gry Geograficzne"
+      },
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/oceania_new-zealand.html",
+        "title": "States and Territories of New Zealand Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "flags_territories",
+    "title": "Territory Flags Quiz - World Geography Games",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/flags_territories.html",
+        "title": "Territory Flags Quiz - World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk_puzzle",
+    "title": "UK Countries Map Puzzle | World Geography Games",
+    "category": "Countries",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_uk_puzzle.html",
+        "title": "UK Countries Map Puzzle | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk_england",
+    "title": "England: UK Counties Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_uk_england.html",
+        "title": "England: UK Counties Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk_n-ireland",
+    "title": "Northern Ireland: Counties Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_uk_n-ireland.html",
+        "title": "Northern Ireland: Counties Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk_scotland",
+    "title": "Council Areas of Scotland Map Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_uk_scotland.html",
+        "title": "Council Areas of Scotland Map Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "europe_uk_wales",
+    "title": "Wales: Principal Areas Quiz | World Geography Games",
+    "category": "General Geography",
+    "region": "Europe",
+    "mechanic": "map-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/europe_uk_wales.html",
+        "title": "Wales: Principal Areas Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "oceania_new-zealand-regions",
+    "title": "Regions of New Zealand Quiz | World Geography Games",
+    "category": "Subdivisions",
+    "region": "Oceania",
+    "mechanic": "subdivision-location",
+    "variants": [
+      {
+        "language": "en",
+        "url": "https://world-geography-games.com/en/oceania_new-zealand-regions.html",
+        "title": "Regions of New Zealand Quiz | World Geography Games"
+      }
+    ]
+  },
+  {
+    "id": "flags_mundo",
+    "title": "Banderas del Mundo Juego - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_mundo.html",
+        "title": "Banderas del Mundo Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "flags_territorios",
+    "title": "Banderas de Territorios Juego - Juegos geográficos",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "es",
+        "url": "https://world-geography-games.com/es/banderas_territorios.html",
+        "title": "Banderas de Territorios Juego - Juegos geográficos"
+      }
+    ]
+  },
+  {
+    "id": "flags_welt",
+    "title": "Flaggen der Welt Quiz - Welt-Quiz Geografie",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_welt.html",
+        "title": "Flaggen der Welt Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "flags_welt_gebiete",
+    "title": "Flaggen Terriorien Quiz - Welt-Quiz Geografie",
+    "category": "Flags",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "de",
+        "url": "https://world-geography-games.com/de/flaggen_welt_gebiete.html",
+        "title": "Flaggen Terriorien Quiz - Welt-Quiz Geografie"
+      }
+    ]
+  },
+  {
+    "id": "flags_monde",
+    "title": "Drapeaux: Pays du monde Quiz - Jeux de Géographie",
+    "category": "Countries",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_monde.html",
+        "title": "Drapeaux: Pays du monde Quiz - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "flags_territoires",
+    "title": "Quiz drapeaux: territoires dépendant et régions autonomes - Jeux de Géographie",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "fr",
+        "url": "https://world-geography-games.com/fr/drapeaux_territoires.html",
+        "title": "Quiz drapeaux: territoires dépendant et régions autonomes - Jeux de Géographie"
+      }
+    ]
+  },
+  {
+    "id": "flags_wereld",
+    "title": "Vlaggen quiz: landen van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_wereld.html",
+        "title": "Vlaggen quiz: landen van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  },
+  {
+    "id": "flags_gebieden",
+    "title": "Vlaggen quiz: gebieden van de wereld - Topo Wereld Quizzen",
+    "category": "General Geography",
+    "region": "World",
+    "mechanic": "flag-quiz",
+    "variants": [
+      {
+        "language": "nl",
+        "url": "https://world-geography-games.com/nl/vlaggen_gebieden.html",
+        "title": "Vlaggen quiz: gebieden van de wereld - Topo Wereld Quizzen"
+      }
+    ]
+  }
+]

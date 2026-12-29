@@ -1,0 +1,205 @@
+{
+  "oceans": [
+    {
+      "id": "pacific",
+      "name": "Pacific Ocean",
+      "areaMlnKm2": 168.7,
+      "maxDepthM": 10928
+    },
+    {
+      "id": "atlantic",
+      "name": "Atlantic Ocean",
+      "areaMlnKm2": 85.1,
+      "maxDepthM": 8486
+    },
+    {
+      "id": "indian",
+      "name": "Indian Ocean",
+      "areaMlnKm2": 70.6,
+      "maxDepthM": 7258
+    },
+    {
+      "id": "southern",
+      "name": "Southern Ocean",
+      "areaMlnKm2": 21.9,
+      "maxDepthM": 7432
+    },
+    {
+      "id": "arctic",
+      "name": "Arctic Ocean",
+      "areaMlnKm2": 15.5,
+      "maxDepthM": 5550
+    }
+  ],
+  "seas": [
+    {
+      "id": "mediterranean",
+      "name": "Mediterranean Sea",
+      "region": "Europe/Africa/Asia"
+    },
+    {
+      "id": "caribbean",
+      "name": "Caribbean Sea",
+      "region": "Americas"
+    },
+    {
+      "id": "south_china",
+      "name": "South China Sea",
+      "region": "Asia"
+    },
+    {
+      "id": "bering",
+      "name": "Bering Sea",
+      "region": "North Pacific"
+    },
+    {
+      "id": "baltic",
+      "name": "Baltic Sea",
+      "region": "Northern Europe"
+    },
+    {
+      "id": "black_sea",
+      "name": "Black Sea",
+      "region": "Eastern Europe"
+    },
+    {
+      "id": "red_sea",
+      "name": "Red Sea",
+      "region": "Middle East/Africa"
+    }
+  ],
+  "rivers": [
+    {
+      "id": "nile",
+      "name": "Nile",
+      "lengthKm": 6650,
+      "continent": "Africa"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "lengthKm": 6400,
+      "continent": "Americas"
+    },
+    {
+      "id": "yangtze",
+      "name": "Yangtze",
+      "lengthKm": 6300,
+      "continent": "Asia"
+    },
+    {
+      "id": "mississippi",
+      "name": "Mississippi-Missouri",
+      "lengthKm": 6275,
+      "continent": "Americas"
+    },
+    {
+      "id": "danube",
+      "name": "Danube",
+      "lengthKm": 2850,
+      "continent": "Europe"
+    },
+    {
+      "id": "rhine",
+      "name": "Rhine",
+      "lengthKm": 1230,
+      "continent": "Europe"
+    },
+    {
+      "id": "ganges",
+      "name": "Ganges",
+      "lengthKm": 2525,
+      "continent": "Asia"
+    }
+  ],
+  "mountains": [
+    {
+      "id": "everest",
+      "name": "Mount Everest",
+      "heightM": 8848,
+      "range": "Himalayas",
+      "continent": "Asia"
+    },
+    {
+      "id": "k2",
+      "name": "K2",
+      "heightM": 8611,
+      "range": "Karakoram",
+      "continent": "Asia"
+    },
+    {
+      "id": "aconcagua",
+      "name": "Aconcagua",
+      "heightM": 6961,
+      "range": "Andes",
+      "continent": "Americas"
+    },
+    {
+      "id": "denali",
+      "name": "Denali",
+      "heightM": 6190,
+      "range": "Alaska Range",
+      "continent": "Americas"
+    },
+    {
+      "id": "kilimanjaro",
+      "name": "Mount Kilimanjaro",
+      "heightM": 5895,
+      "range": "Eastern Rift",
+      "continent": "Africa"
+    },
+    {
+      "id": "elbrus",
+      "name": "Mount Elbrus",
+      "heightM": 5642,
+      "range": "Caucasus",
+      "continent": "Europe"
+    },
+    {
+      "id": "mont_blanc",
+      "name": "Mont Blanc",
+      "heightM": 4808,
+      "range": "Alps",
+      "continent": "Europe"
+    },
+    {
+      "id": "fuji",
+      "name": "Mount Fuji",
+      "heightM": 3776,
+      "range": "Japanese Alps",
+      "continent": "Asia"
+    }
+  ],
+  "deserts": [
+    {
+      "id": "sahara",
+      "name": "Sahara Desert",
+      "areaMlnKm2": 9.2,
+      "continent": "Africa"
+    },
+    {
+      "id": "arabian",
+      "name": "Arabian Desert",
+      "areaMlnKm2": 2.3,
+      "continent": "Asia"
+    },
+    {
+      "id": "gobi",
+      "name": "Gobi Desert",
+      "areaMlnKm2": 1.3,
+      "continent": "Asia"
+    },
+    {
+      "id": "kalahari",
+      "name": "Kalahari Desert",
+      "areaMlnKm2": 0.9,
+      "continent": "Africa"
+    },
+    {
+      "id": "atacama",
+      "name": "Atacama Desert",
+      "areaMlnKm2": 0.1,
+      "continent": "Americas"
+    }
+  ]
+}

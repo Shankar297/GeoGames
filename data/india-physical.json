@@ -1,0 +1,47 @@
+{
+  "rivers": [
+    { "id": "ganga", "name": "Ganga River", "lengthKm": 2525, "origin": "Gangotri Glacier (Uttarakhand)", "states": ["Uttarakhand", "Uttar Pradesh", "Bihar", "West Bengal"], "color": "#0284c7" },
+    { "id": "yamuna", "name": "Yamuna River", "lengthKm": 1376, "origin": "Yamunotri Glacier", "states": ["Uttarakhand", "Himachal Pradesh", "Haryana", "Delhi", "Uttar Pradesh"], "color": "#0284c7" },
+    { "id": "brahmaputra", "name": "Brahmaputra River", "lengthKm": 2900, "origin": "Himalayas (Tibet)", "states": ["Arunachal Pradesh", "Assam"], "color": "#0284c7" },
+    { "id": "godavari", "name": "Godavari River (Dakshin Ganga)", "lengthKm": 1465, "origin": "Trimbakeshwar (Maharashtra)", "states": ["Maharashtra", "Telangana", "Andhra Pradesh"], "color": "#0284c7" },
+    { "id": "krishna", "name": "Krishna River", "lengthKm": 1400, "origin": "Mahabaleshwar (Maharashtra)", "states": ["Maharashtra", "Karnataka", "Telangana", "Andhra Pradesh"], "color": "#0284c7" },
+    { "id": "narmada", "name": "Narmada River", "lengthKm": 1312, "origin": "Amarkantak (Madhya Pradesh)", "states": ["Madhya Pradesh", "Maharashtra", "Gujarat"], "color": "#0284c7" },
+    { "id": "kaveri", "name": "Kaveri River", "lengthKm": 800, "origin": "Talakaveri (Karnataka)", "states": ["Karnataka", "Tamil Nadu"], "color": "#0284c7" },
+    { "id": "mahanadi", "name": "Mahanadi River", "lengthKm": 858, "origin": "Dhamtari (Chhattisgarh)", "states": ["Chhattisgarh", "Odisha"], "color": "#0284c7" },
+    { "id": "tapti", "name": "Tapti River", "lengthKm": 724, "origin": "Multai (Madhya Pradesh)", "states": ["Madhya Pradesh", "Maharashtra", "Gujarat"], "color": "#0284c7" },
+    { "id": "indus", "name": "Indus River", "lengthKm": 3180, "origin": "Tibetan Plateau", "states": ["Ladakh", "Jammu and Kashmir", "Punjab"], "color": "#0284c7" }
+  ],
+  "mountains": [
+    { "id": "kanchenjunga", "name": "Kanchenjunga (8,586 m)", "state": "Sikkim", "heightM": 8586, "significance": "Highest peak in India, 3rd highest in the world", "color": "#e11d48" },
+    { "id": "nanda_devi", "name": "Nanda Devi (7,816 m)", "state": "Uttarakhand", "heightM": 7816, "significance": "Highest peak located entirely within India", "color": "#e11d48" },
+    { "id": "kamet", "name": "Kamet Peak (7,756 m)", "state": "Uttarakhand", "heightM": 7756, "significance": "Second highest peak in Zaskar range", "color": "#e11d48" },
+    { "id": "anamudi", "name": "Anamudi Peak (2,695 m)", "state": "Kerala", "heightM": 2695, "significance": "Highest peak in South India and Western Ghats", "color": "#e11d48" },
+    { "id": "doddabetta", "name": "Doddabetta (2,637 m)", "state": "Tamil Nadu", "heightM": 2637, "significance": "Highest mountain in the Nilgiri Hills", "color": "#e11d48" },
+    { "id": "guru_shikhar", "name": "Guru Shikhar (1,722 m)", "state": "Rajasthan", "heightM": 1722, "significance": "Highest point of the Aravalli Range", "color": "#e11d48" },
+    { "id": "kalsubai", "name": "Kalsubai Peak (1,646 m)", "state": "Maharashtra", "heightM": 1646, "significance": "Highest peak of Maharashtra in Sahyadri range", "color": "#e11d48" }
+  ],
+  "monuments": [
+    { "id": "taj_mahal", "name": "Taj Mahal", "location": "Agra, Uttar Pradesh", "year": "1632 AD", "type": "UNESCO World Heritage Site" },
+    { "id": "red_fort", "name": "Red Fort", "location": "New Delhi", "year": "1639 AD", "type": "Historic Mughal Citadel" },
+    { "id": "qutub_minar", "name": "Qutub Minar", "location": "New Delhi", "year": "1192 AD", "type": "Tallest brick minaret in the world" },
+    { "id": "hampi", "name": "Hampi Monuments", "location": "Vijayanagara, Karnataka", "year": "14th Century", "type": "Vijayanagara Empire Capital" },
+    { "id": "sun_temple", "name": "Konark Sun Temple", "location": "Konark, Odisha", "year": "1250 AD", "type": "Architectural Marvel & UNESCO Site" },
+    { "id": "gateway_of_india", "name": "Gateway of India", "location": "Mumbai, Maharashtra", "year": "1924 AD", "type": "Iconic Waterfront Arch Monument" },
+    { "id": "ajanta_ellora", "name": "Ajanta & Ellora Caves", "location": "Aurangabad, Maharashtra", "year": "2nd Century BCE", "type": "Ancient Rock-Cut Cave Temples" },
+    { "id": "meenakshi_temple", "name": "Meenakshi Amman Temple", "location": "Madurai, Tamil Nadu", "year": "6th Century CE", "type": "Historic Dravidian Temple" },
+    { "id": "charminar", "name": "Charminar", "location": "Hyderabad, Telangana", "year": "1591 AD", "type": "Historic Mosque & Landmark" },
+    { "id": "victoria_memorial", "name": "Victoria Memorial", "location": "Kolkata, West Bengal", "year": "1921 AD", "type": "Grand Marble Monument" }
+  ],
+  "districts": [
+    { "id": "mumbai_suburban", "name": "Mumbai Suburban", "state": "Maharashtra", "significance": "Most populated district of Maharashtra" },
+    { "id": "pune", "name": "Pune", "state": "Maharashtra", "significance": "Oxford of the East and IT hub" },
+    { "id": "bengaluru_urban", "name": "Bengaluru Urban", "state": "Karnataka", "significance": "Silicon Valley of India" },
+    { "id": "ahmedabad", "name": "Ahmedabad", "state": "Gujarat", "significance": "Commercial capital of Gujarat & UNESCO Heritage City" },
+    { "id": "jaipur", "name": "Jaipur", "state": "Rajasthan", "significance": "Pink City & state capital" },
+    { "id": "lucknow", "name": "Lucknow", "state": "Uttar Pradesh", "significance": "City of Nawabs" },
+    { "id": "varanasi", "name": "Varanasi", "state": "Uttar Pradesh", "significance": "Spiritual capital of India" },
+    { "id": "patna", "name": "Patna", "state": "Bihar", "significance": "Ancient capital of Magadha (Pataliputra)" },
+    { "id": "chennai", "name": "Chennai", "state": "Tamil Nadu", "significance": "Detroit of India" },
+    { "id": "kolkata", "name": "Kolkata", "state": "West Bengal", "significance": "City of Joy & cultural capital" }
+  ]
+}

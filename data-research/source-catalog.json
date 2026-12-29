@@ -1,0 +1,42 @@
+[
+  {
+    "entityType": "country_boundaries",
+    "dataset": "Natural Earth 1:50m / 1:110m Admin 0 Countries",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.naturalearthdata.com/",
+    "attribution": "Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.",
+    "format": "GeoJSON / TopoJSON"
+  },
+  {
+    "entityType": "subdivision_boundaries",
+    "dataset": "Natural Earth 1:50m Admin 1 States & Provinces",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.naturalearthdata.com/",
+    "attribution": "Made with Natural Earth.",
+    "format": "GeoJSON / TopoJSON"
+  },
+  {
+    "entityType": "geography_metadata",
+    "dataset": "GeoNames & UN Geospatial / ISO 3166-1",
+    "license": "CC-BY 4.0 / Public Domain",
+    "sourceUrl": "https://www.geonames.org/",
+    "attribution": "Geographic entity coordinates and hierarchical data provided by GeoNames.",
+    "format": "JSON"
+  },
+  {
+    "entityType": "flags",
+    "dataset": "Public Domain World & Sub-national Flags",
+    "license": "Public Domain / CC0 / MIT",
+    "sourceUrl": "https://flagicons.lipis.dev/ & Wikimedia Commons",
+    "attribution": "Flags in the public domain via Wikimedia Commons and open flag collections.",
+    "format": "SVG"
+  },
+  {
+    "entityType": "physical_features",
+    "dataset": "Natural Earth Physical (Rivers, Lakes, Oceans, Mountains, Deserts)",
+    "license": "Public Domain",
+    "sourceUrl": "https://www.naturalearthdata.com/",
+    "attribution": "Natural Earth Physical vector layers.",
+    "format": "GeoJSON / TopoJSON"
+  }
+]

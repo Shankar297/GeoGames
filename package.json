@@ -1,0 +1,19 @@
+{
+  "name": "geogames-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=apps/web run build",
+    "start": "npm --workspace=apps/web run start",
+    "test": "node scripts/run-tests.mjs",
+    "data:import": "node scripts/build-geo-database.mjs",
+    "data:validate": "node scripts/validate-data.mjs",
+    "parity:report": "node scripts/generate-parity-matrix.mjs"
+  },
+  "devDependencies": {}
+}
